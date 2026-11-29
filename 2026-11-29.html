@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-11-29</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-11-29</h1>
+  <p class="sub">A quiet Sunday, and RSNA 2026 opens today. The top items are a delay-robust bilateral teleoperation observer, GE HealthCare's RSNA session on sweep-based 3D tomographic ultrasound (PIUR tUS), and a VR-versus-2D haptic manipulation study. Most papers newly indexed on arXiv and PubMed in the last three days had already been reported. Sources checked: arXiv (five API queries), PubMed (last three days, three queries), Crossref (four of five queries; one was rate-limited), and web searches for news, companies, social posts and deadlines. Google Scholar redirected the automated request to a Google interstitial, so no Scholar results were available.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#health">Remote health</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/rnc.70883" target="_blank" rel="noopener">Bilateral State Estimation and Synchronization Control for Teleoperation Systems With Event-Triggered Measurements and Time-Varying Delays</a></h3>
+    <p class="meta">Shaobo Shen, Huan Xu, Haochen Zhang, et al. &middot; Int J Robust Nonlinear Control &middot; Crossref record created 29 Nov 2026</p>
+    <p>The authors propose a cascade impulsive observer and an observer-driven event-triggering rule. Together they estimate master and slave states and synchronize them when measurements are sparse and delays vary over time. The method was validated only in simulation on a 2-DOF teleoperation system, and the abstract gives no numbers.</p>
+    <p><em>Why it matters:</em> event-triggered, bandwidth-limited state estimation is relevant to reducing network traffic in model-mediated tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://www.gehealthcare.com/en/rsna-2026/ultrasound-precision-care-education-room/onsite-activity-3d-thyroid-tomographic-ultrasound" target="_blank" rel="noopener">3D thyroid ultrasound innovation: AI-powered sweep-based tomographic ultrasound (RSNA 2026 session)</a></h3>
+    <p class="meta">GE HealthCare &middot; RSNA booth 8349, 1 Dec 2026, presented by Dr. Tara Henrichsen (Mayo Clinic)</p>
+    <p>GE will present PIUR tUS inside, a sweep-based 3D tomographic ultrasound system that runs as a hosted app on LOGIQ scanners. It detects thyroid lobes and nodules and measures and annotates them automatically. The session covers surgical planning and therapy monitoring, and the page gives no performance numbers.</p>
+    <p><em>Why it matters:</em> tracked freehand 3D reconstruction is being built into a major vendor's platform. A <a href="https://www.gehealthcare.com/en/rsna-2026/ultrasound-precision-care-education-room/onsite-activity-open-platform-ultrasound-innovation" target="_blank" rel="noopener">companion panel on 30 Nov</a> about the LOGIQ open platform includes PIUR, MediView XR (AR), PCaVision and KAIST/Barreleye, and lists AI, real-time data streaming and AR as topics.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.3390/app162311678" target="_blank" rel="noopener">Bimanual Virtual Object Manipulation with Haptic Feedback: A Within-Subject Comparison of Immersive and Non-Immersive Displays</a></h3>
+    <p class="meta">Imre Cikajlo &middot; Applied Sciences &middot; Crossref record created 25 Nov 2026</p>
+    <p>Thirty participants performed a bimanual virtual task wearing a haptic glove on the receiving hand. They used an immersive 3D/VR display and a 2D display. Throughput was 35% higher in VR (5.71 vs 4.24 objects/min, p<sub>adj</sub>&nbsp;=&nbsp;0.0009), and tasks finished about 14&nbsp;s faster.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43102928/" target="_blank" rel="noopener">Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor</a></h3>
+    <p class="meta">Qiu Y, Zhang G, Zhu J, et al. &middot; Science Advances, epub 27 Nov 2026 &middot; <a href="https://doi.org/10.1126/sciadv.aej3404" target="_blank" rel="noopener">doi:10.1126/sciadv.aej3404</a></p>
+    <p>The sensor separates surface texture from material properties using a friction-force-gradient metric that correlates with surface energy. It was mounted on a robot to assess coating wear. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43106111/" target="_blank" rel="noopener">Ionic Actuators with Biological Microstructures: Enhanced Electromechanical Performance toward Haptic Feedback</a></h3>
+    <p class="meta">Kang R, Li Y, Zhang H, et al. &middot; ACS Appl Mater Interfaces &middot; <a href="https://doi.org/10.1021/acsami.6c20398" target="_blank" rel="noopener">doi:10.1021/acsami.6c20398</a></p>
+    <p>A substrate replicated from a reed leaf gave the actuators 11.3&nbsp;mm displacement and 2.71&nbsp;mN blocking force, and they lasted 352,500 cycles. A 2&times;2 wireless haptic array reached 92% encoding accuracy. This is a materials paper about soft wearable haptic displays.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43088157/" target="_blank" rel="noopener">Three-Dimensional Imaging, Printing, and Augmented Reality in Surgical Oncology: A Descriptive Feasibility Report</a></h3>
+    <p class="meta">Oudeh A, Kim HH, Michael S, et al. &middot; Cancers (Basel), epub 13 Nov 2026 &middot; <a href="https://doi.org/10.3390/cancers18223627" target="_blank" rel="noopener">doi:10.3390/cancers18223627</a> &middot; title shortened</p>
+    <p>The report describes seven case groups, each with 1&ndash;14 patients, across several specialties. They include skull-base cases and three robotic partial nephrectomies planned with AR. It makes no formal outcome comparisons.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <p>Today brought no new robotic, tele- or micro-ultrasound papers with abstracts. The two new ultrasound preprints on arXiv, on anatomically consistent US video generation and physics-informed Gaussian splatting for B-mode images, were reported previously. Records for an IEEE/ASME T-Mech paper on autonomous robotic thyroid ultrasound appeared without an abstract and are listed under Other Links.</p>
+
+  <h2 id="health">Remote health &amp; communications</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.67307/ijis.v1i1.27" target="_blank" rel="noopener">Patient Protection for Operations Using Telesurgery Technology</a></h3>
+    <p class="meta">Puspita N, Prabandani FL, Grejvania EC, et al. &middot; Immortalis J Interdisciplinary Studies &middot; Crossref record created 28 Nov 2026</p>
+    <p>This doctrinal legal study covers informed consent, cross-border regulation and liability for system failures in telesurgery. It concludes that current legal systems are not adequate and proposes a multi-layered regulatory framework.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43104641/" target="_blank" rel="noopener">Imaging Modalities for Perforator Localization in Free Flap Reconstruction: A Systematic Review and Meta-Analysis</a></h3>
+    <p class="meta">Jameel M, Heredia RP, Farooq O, et al. &middot; Microsurgery, Dec 2026 &middot; <a href="https://doi.org/10.1002/micr.70365" target="_blank" rel="noopener">doi:10.1002/micr.70365</a> &middot; title shortened</p>
+    <p>The review pools 10 randomized trials with 545 patients that compared advanced imaging (CTA, MRA, ICG, thermography and mixed reality) with Doppler or no imaging. Flap failure (RR 0.33, 95% CI 0.07&ndash;1.59) and operative time did not differ significantly.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>RSNA 2026 runs in Chicago from 29 Nov to 2&ndash;3 Dec (sources give both end dates). Philips' pre-show ultrasound launch, Skylight Device Manager, was reported earlier. Its <a href="https://www.usa.philips.com/healthcare/event/upcoming/rsna" target="_blank" rel="noopener">RSNA page</a> lists reveal sessions on 29&ndash;30 Nov. I found no RSNA ultrasound launches yet from Siemens, Butterfly or Clarius, and no robotic-ultrasound announcement. I found no new telesurgery news after the ACS report of the first domestic US telesurgery, which was reported earlier. Searches of X and LinkedIn found no verifiable posts from the past week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>29 Nov &ndash; 2 Dec:</strong> RSNA 2026 in Chicago. GE's ultrasound sessions are on 30 Nov (open-platform panel) and 1 Dec (3D tomographic thyroid).</li>
+    <li><strong>2&ndash;3 Dec:</strong> the FDA public workshop on robotic devices with autonomous or remote-teleoperation capabilities (reported previously).</li>
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on telesurgery and autonomy (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as Crossref records with no abstract, or as search results. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1109/tmech.2026.3751708/mm1" target="_blank" rel="noopener">Autonomous Robotic Ultrasound for Thyroid Examination: Modeling, Control, and Verification</a> (Peng J; IEEE/ASME T-Mech supplementary video). There is no abstract, and the parent article record was not found.</li>
+    <li><a href="https://doi.org/10.1002/jum.295_70556" target="_blank" rel="noopener">Robotic Respiratory Motion-Compensated Histotripsy for Renal Targets Based on Feature Extraction of Ultrasound Imaging</a> (J Ultrasound Med abstract supplement). No authors or abstract in the record.</li>
+    <li><a href="https://doi.org/10.1002/jum.126_70556" target="_blank" rel="noopener">Enhancing Breast Lesion Assessment Using Quantitative Ultrasound (QUS) and Machine Learning in 3D Automated Breast Ultrasound (ABUS)</a> (J Ultrasound Med abstract supplement). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1007/978-3-031-49620-2_119-1" target="_blank" rel="noopener">5G and Telesurgery</a> (Rawal S, Khanna A, Patel M, et al.; chapter in Tewari's Textbook of Prostate Cancer). No abstract.</li>
+    <li><a href="https://doi.org/10.1109/smc63593.2026.11789236" target="_blank" rel="noopener">Understanding Motor Learning Experiences with Personalized Multi-Haptic Feedback</a> (Lee K, Dadarya A, Yang F, et al.; IEEE SMC 2026). No abstract.</li>
+    <li><a href="https://doi.org/10.1109/smc63593.2026.11788622" target="_blank" rel="noopener">Haptic Shared Control of Impedance-Coupled UAV Formations via Individual Control Barrier Functions</a> (Liu W, Wang K, Svinin M; IEEE SMC 2026). No abstract.</li>
+    <li><a href="https://doi.org/10.1145/3829251.3839410" target="_blank" rel="noopener">TactSlide: Continuous Sliding and Multi-Texture Rendering on a 3-DOF Handheld Haptic Controller</a> (Hu T, Gao H, Li Z, et al.; SIGGRAPH Asia 2026 E-Tech). No abstract.</li>
+  </ul>
+</main>
+</body>
+</html>
