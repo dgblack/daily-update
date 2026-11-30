@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-11-30</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-11-30</h1>
+  <p class="sub">The top items are an Earth-to-Moon bilateral teleoperation framework built around a 3&nbsp;s round-trip delay, a neuromorphic e-skin and forearm haptic display for telepresence, and a new journal record of Europe's first inter-hospital remote robotic coronary bypass. Sources checked: arXiv (four API queries), PubMed (last three days, three queries), Crossref (four of five queries; the robotic-ultrasound query was rate-limited), and web searches for news, companies, social posts and deadlines. Google Scholar again redirected automated requests to a Google interstitial, so no Scholar results were available.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#health">Remote health</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.37248" target="_blank" rel="noopener">Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence</a></h3>
+    <p class="meta">Huseyin Tugcan Dinc, Johannes Heidersberger, Christos Kyriazis, et al. (10 authors) &middot; arXiv, 27 Nov 2026</p>
+    <p>The framework combines learning from demonstration, shared autonomy and passivity-guaranteed delayed direct teleoperation to handle a round-trip delay of about three seconds. Skills are learned in a delay-free lunar analog environment and then transferred to the remote site. The abstract gives no quantitative results.</p>
+    <p><em>Why it matters:</em> it is a current example of switching between autonomy and passive delayed teleoperation at very large delays, which parallels model-mediated tele-ultrasound over poor links.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43108169/" target="_blank" rel="noopener">Neuromorphic tactile sensing and haptic display enable fine distributed cutaneous feedback in telepresence</a></h3>
+    <p class="meta">Singuaroli M, Filosa M, Leonardis D, &hellip; Oddo CM &middot; Communications Engineering 5:211 (2026); newly indexed in PubMed &middot; <a href="https://doi.org/10.1038/s44172-026-00757-7" target="_blank" rel="noopener">doi:10.1038/s44172-026-00757-7</a></p>
+    <p>The INTHIS system links a remote robotic e-skin with neuromorphic encoding to a 23-unit forearm haptic display. Over more than 1,900 trials, it achieved 16&nbsp;mm localization RMSE and 96% correct localization of the stimulated area.</p>
+    <p><em>Why it matters:</em> distributed cutaneous feedback is an alternative to single-point kinesthetic force feedback for conveying probe&ndash;tissue contact in teleoperation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1186/s13019-026-04866-4" target="_blank" rel="noopener">First inter-hospital remote robotic-assisted coronary bypass surgery in Europe: demonstration between Warsaw and Gdansk</a></h3>
+    <p class="meta">Piotr Suwalski, Rados&#322;aw Smoczy&#324;ski, Maciej Bartczak, et al. &middot; Journal of Cardiothoracic Surgery &middot; Crossref record created 30 Nov 2026</p>
+    <p>This is the peer-reviewed write-up of the Polish demonstration. The article page redirected to a login, so I could not read the abstract. Search-result coverage (<a href="https://www.polskieradio.pl/395/7789/Artykul/3560088" target="_blank" rel="noopener">Polskie Radio</a>, <a href="https://holistic.news/en/?p=14516" target="_blank" rel="noopener">Holistic News</a>) dates the procedure to 1 Aug 2025 and says it used the Chinese EDGE MP1000 robot over about 300&ndash;350&nbsp;km with a reported delay of about 5&nbsp;ms. These details come from search snippets, not the paper.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.17576/jkukm-2026-38(8)-28" target="_blank" rel="noopener">Real-Time Robot Arm Teleoperation System with Master-Slave and Multithreading Configuration</a></h3>
+    <p class="meta">Ahmad Faiz Fawzan Ahmad Zainudin, Mohd Hairi Mohd Zaman, Muhammad Ammirrul Atiqi Mohd Zainuri, et al. &middot; Jurnal Kejuruteraan &middot; Crossref record created 30 Nov 2026</p>
+    <p>This is a ROS-based 6-DOF master&ndash;slave system simulated in Gazebo with a UR10e slave. Multithreading cut mean communication latency from 220.95&nbsp;ms to 31.90&nbsp;ms and end-effector position RMSE from 1.51&nbsp;mm to 0.095&nbsp;mm. The work is simulation only.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43107786/" target="_blank" rel="noopener">Spatial Localization of Touch on a Robotic Limb in the Absence of Direct Haptic Feedback</a></h3>
+    <p class="meta">Foster C, Giancane M, Peviani VC, et al. &middot; Advanced Science, online 29 Nov 2026 &middot; <a href="https://doi.org/10.1002/advs.79037" target="_blank" rel="noopener">doi:10.1002/advs.79037</a></p>
+    <p>Four vibration motors on a wearable robotic extra thumb (the Third Thumb) produced distinct signatures at the limb&ndash;body interface. Participants localized touch above chance, and representational similarity analysis favoured the stimulus's spatial position over limb-based coordinates. The abstract gives no effect sizes.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.37173" target="_blank" rel="noopener">Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation</a></h3>
+    <p class="meta">Ji Pei &middot; arXiv, 27 Nov 2026</p>
+    <p>Both policies were trained on 2,932 glove-teleoperated demonstrations. The world-action model is 1.9&nbsp;mm more accurate when given dense visual history, but the VLA is 4.0&nbsp;mm more accurate once latency is included (100 vs 308&nbsp;ms). Both jump about 19&nbsp;mm at action-chunk boundaries.</p>
+    <p><em>Why it matters:</em> it measures how inference latency costs accuracy in learned manipulation policies, relevant if autonomy is blended into teleoperated scanning.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.31684" target="_blank" rel="noopener">CROSS-Calib: Selective Channel Calibration for Ultrasound Reconstruction</a></h3>
+    <p class="meta">Tongxiao Hu, Junyu Zhou &middot; arXiv, 23 Nov 2026</p>
+    <p>Corrupted channel data is repaired by using other channels' predictions as references for amplitude and phase calibration, with a gate that chooses between calibrated measurements and predicted echoes. It beat all baselines on in vivo data with gain errors and transient interference, and it restored cyst contrast in phantoms. The abstract gives no numeric metrics.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/jum.70571" target="_blank" rel="noopener">Identification of Vulnerable Plaques in Moderate-to-Severe Stenosis Using Texture Analysis Ultrasound Carotid Elastography</a></h3>
+    <p class="meta">Shuang Chen, Yi Tan, Rui Pan, et al. &middot; J Ultrasound Med &middot; Crossref record created 28 Nov 2026</p>
+    <p>The study included 88 patients with histology-confirmed plaques (48 vulnerable). Elastography reached 83.3% sensitivity, 70% specificity and 77.3% accuracy, compared with 66.7%, 72.5% and 69.3% for B-mode. The contrast texture feature gave the best AUC, 0.81.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.37650" target="_blank" rel="noopener">Tissue-Aware Digital Twins for Fluence and Skin Tone Modeling in Photoacoustic Imaging</a></h3>
+    <p class="meta">Moritz Schillinger, Maja Schlereth, Felix Wachter, et al. &middot; arXiv, 27 Nov 2026</p>
+    <p>A network segments tissues from co-registered ultrasound to build per-patient digital twins, and Monte Carlo simulation of these twins gives fluence correction. The authors report reduced depth bias and reduced skin-type-related signal variation in simulations and clinical data. The abstract gives no numbers.</p>
+  </div>
+
+  <h2 id="health">Remote health &amp; communications</h2>
+  <p>The remote robotic coronary bypass record is under Top picks. The other new telesurgery item from PubMed, a meta-analysis of 5G remote orthopaedic and spinal robotic surgery (J Robot Surg), was reported earlier. I found no new telesurgery news from the last few days.</p>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <div class="card">
+    <h3><a href="https://www.appliedradiology.com/news/samsung-healthcare-unveils-innovations-in-radiography-and-ultrasound-at-rsna-2026" target="_blank" rel="noopener">Samsung Healthcare Unveils Innovations in Radiography and Ultrasound at RSNA 2026</a></h3>
+    <p class="meta">Applied Radiology (Samsung HME America news release) &middot; 9 Nov 2026</p>
+    <p>At RSNA, Samsung is showing the X10 tablet ultrasound system, along with R20 upgrades for AI liver-fat quantification (Deep USFF) and viscosity imaging. All of its ultrasound systems now run a shared Windows 11 software architecture. The release gives no performance figures for the ultrasound products.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://www.gehealthcare.com/en/rsna-2026/ultrasound-precision-care-education-room/onsite-activity-ai-ultrasound-workflow" target="_blank" rel="noopener">GE HealthCare RSNA session: AI ultrasound workflow</a></h3>
+    <p class="meta">GE HealthCare &middot; RSNA booth 8349, 29 Nov 2026 &middot; Adrian Lim (Imperial College London), Anita Martin (GE)</p>
+    <p>The session presented early clinical experience with AI image optimization, automatic anatomical measurements and automated protocols in a high-volume practice. The page gives no numbers. GE's 3D tomographic thyroid session (PIUR tUS) is on 1 Dec and was reported yesterday.</p>
+  </div>
+  <p>I found no November 2026 announcements from Butterfly, Clarius, Exo, Moon Surgical, Intuitive, Medtronic or SS Innovations. Searches of X and LinkedIn returned no verifiable posts from the past week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>Now &ndash; 2 Dec:</strong> RSNA 2026 in Chicago. GE's 3D tomographic thyroid ultrasound session is on 1 Dec.</li>
+    <li><strong>2&ndash;3 Dec:</strong> the FDA public workshop on robotic devices with autonomous or remote-teleoperation capabilities (reported previously).</li>
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on telesurgery and autonomy (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as Crossref records with no abstract, or as search results. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://www.nature.com/articles/s44172-026-00757-7" target="_blank" rel="noopener">Neuromorphic tactile sensing and haptic display &hellip; in telepresence</a> (publisher page). Could not open because it redirected to a login; the summary above comes from PubMed.</li>
+    <li><a href="https://doi.org/10.1016/j.cej.2026.184586" target="_blank" rel="noopener">BiSe-coated glass-fiber textiles for infrared photo-detection and pressure sensing in robotic teleoperation</a> (Li P, Lang S, Yang Q, et al.; Chemical Engineering Journal). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.23977/medsc.2026.070403" target="_blank" rel="noopener">3D Printing and Mixed Reality in Surgery: A Narrative Review</a> (MEDS Clinical Medicine). No authors or abstract in the record.</li>
+    <li><a href="https://doi.org/10.1038/s41390-026-05631-y" target="_blank" rel="noopener">Quantitative thalami volumetry in premature infants using cranial 3D ultrasound and automatic segmentation with deep learning approaches</a> (Quetin P, Nguyen K-L, Martin M, et al.; Pediatric Research). No abstract in the record.</li>
+    <li><a href="https://www.polskieradio.pl/395/7789/Artykul/3560088" target="_blank" rel="noopener">Polskie Radio English Section: Europe's first remote robotic surgery (2025)</a>. Seen only as a search result and not opened.</li>
+  </ul>
+</main>
+</body>
+</html>
