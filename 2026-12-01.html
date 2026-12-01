@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-01</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-01</h1>
+  <p class="sub">The top items are a nine-case series of telerobotic uro-oncologic surgery over a 40&nbsp;km link with the Indian SSI Mantra robot, a wireless tactile glove in Nature Communications that digitizes clinicians' manual force, and an EMG-annotated teleoperation dataset that raises learned-policy success. Sources checked: arXiv (one API query, plus the cs.RO and eess.IV new listings; three API queries were rate-limited), PubMed (last three days, four queries), Crossref (three of five queries; two were rate-limited), and web searches for news, companies, social posts and deadlines. Google Scholar again redirected automated requests to a Google interstitial, so no Scholar results were available. It was a quiet day.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43114734/" target="_blank" rel="noopener">Successful Telerobotic Complex Uro-Oncologic Surgery Experience Using SSI Mantra&trade;, an Indian Robot</a></h3>
+    <p class="meta">Rawal SK, Khanna A, Singh A, &hellip; Saurabh N (Rajiv Gandhi Cancer Institute, New Delhi) &middot; J Endourol, online 30 Nov 2026 &middot; <a href="https://doi.org/10.1177/08927790261510961" target="_blank" rel="noopener">doi:10.1177/08927790261510961</a></p>
+    <p>Nine major uro-oncologic procedures were performed between June 2024 and April 2026, with the console at SSI headquarters in Gurugram about 40&nbsp;km from the patient-side robot in New Delhi. Mean transmission latency was 40&ndash;50&nbsp;ms, round-trip time 80&ndash;100&nbsp;ms, jitter under 10&nbsp;ms and packet loss under 0.1%. There were no intraoperative complications, technical failures or conversions.</p>
+    <p><em>Why it matters:</em> it gives reported network figures from a clinical telesurgery series, which are useful as reference values for clinical tele-ultrasound links.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43113643/" target="_blank" rel="noopener">Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove</a></h3>
+    <p class="meta">Wang Y, Fan W, Wang Y, &hellip; Han M (Peking University) &middot; Nature Communications 17:11921, 30 Nov 2026 &middot; <a href="https://doi.org/10.1038/s41467-026-79749-2" target="_blank" rel="noopener">doi:10.1038/s41467-026-79749-2</a></p>
+    <p>The glove uses Hall sensors and magnetic elastomers to measure normal force, shear, torque, tissue modulus and curvature during hands-on clinical manipulation. The authors validated it for rotator-cuff injury assessment and for puncture guidance in animal models, and they position it as a way to give surgical robots tactile perception. The abstract gives no accuracy figures.</p>
+    <p><em>Why it matters:</em> it could record expert hand forces and palpation, either as a haptic reference for human teleoperation or as demonstration data for robotic scanning.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.39508" target="_blank" rel="noopener">Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies</a></h3>
+    <p class="meta">Anupam Pani, Wenbo Li, Jiahao Zhang, Yuxian Li, et al. &middot; arXiv, 29 Nov 2026</p>
+    <p>The dataset contains 5,500 teleoperated demonstrations across 35 real and simulated tasks, each paired with 8-channel forearm EMG from the operator. Adding EMG prediction as a training-only auxiliary head raised mean success on nine real-world tasks from 40.9% to 58.9%. The abstract reports gains under camera occlusion and across VLA backbones.</p>
+    <p><em>Why it matters:</em> the operator's muscle activity carries force and intent information that video alone misses, which is relevant for learning from tele-ultrasound sessions.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.40094" target="_blank" rel="noopener">Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks</a></h3>
+    <p class="meta">Andrew Razjigaev, Nguyen B.N. Le, Jonathan Eden, Vincent Crocher, et al. &middot; arXiv, 29 Nov 2026 (ACRA 2026)</p>
+    <p>The authors scale robot assistance with Fitts' index of difficulty, using a closed-form arbitration weight. In a 20-person planar reaching study, assisted reaches settled 16% faster than the target, even after accounting for practice. Trials were often faster than the robot alone, which the blending model does not capture.</p>
+    <p><em>Why it matters:</em> it offers a simple principled rule for how much shared-control guidance to give, which could apply to guidance toward a target probe pose.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.40107" target="_blank" rel="noopener">Human Predictive Control of Welding Robot through Generative AI Enhanced Human-Robot Collaboration</a></h3>
+    <p class="meta">Yue Cao, Ninshu Ma, Qiang Ye, YuMing Zhang &middot; arXiv, 29 Nov 2026 (J Manuf Processes 177, 2026)</p>
+    <p>In this VR teleoperation system for arc welding, a hybrid latent VAE predicts future weld-pool images and shows them to the operator, who can then adjust the torch ahead of time. The abstract gives no numbers. It is an industrial example of showing predicted future sensor images as a form of model-mediated feedback.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.39080" target="_blank" rel="noopener">PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography</a></h3>
+    <p class="meta">Gangwon Jeong, Mark A. Anastasio &middot; arXiv, 28 Nov 2026</p>
+    <p>PAUSCT is an open-source Python/JAX package for 2D and 3D full-wave reconstruction. Its adjoint gradients matched automatic differentiation to within 0.006% relative RMS, while reverse-mode AD took about 6&ndash;29% longer. In a 3D breast phantom, using the USCT-derived sound speed cut the PACT initial-pressure error from 60.3% to 29.1%.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43114709/" target="_blank" rel="noopener">Heterogeneous Agreement-Guided Semi-Supervised Ultrasound Segmentation</a></h3>
+    <p class="meta">Guo N, Song S, Tan M, &hellip; Zhang Q &middot; Int J Med Robot Comput Assist Surg 22(6):e70261, Dec 2026 &middot; <a href="https://doi.org/10.1002/rcs.70261" target="_blank" rel="noopener">doi:10.1002/rcs.70261</a></p>
+    <p>Two lightweight networks plus MedSAM manage pseudo-labels when only 10% of the training data is labelled, across four ultrasound datasets. Compared with FDCL, 95th-percentile Hausdorff distance fell by 16.1% on radial artery and 11.4% on carotid, with similar overlap scores. Lightweight vessel segmentation like this suits real-time robotic vascular scanning.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.18525/cu.2026.11.2.152" target="_blank" rel="noopener">Impact of Caliper Annotations on Deep Learning Classification of Hepatocellular Carcinoma and Hemangioma on B-Mode Ultrasound</a></h3>
+    <p class="meta">Jisoo Tak, Namkee Oh &middot; Clinical Ultrasound &middot; Crossref record created 30 Nov 2026</p>
+    <p>The study used 5,385 public liver images with a patient-level split. Training with and without caliper annotations gave equivalent accuracy (difference 0.55 percentage points, 90% CI &minus;0.94 to 2.04). However, inserting a synthetic caliper flipped 2.33% of predictions for the model trained without annotations, compared with 0.75% for the model trained on pooled data.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2611.40665" target="_blank" rel="noopener">Echocardiography ejection-fraction estimation (eess.IV, new)</a></h3>
+    <p class="meta">Xuan Lin, Lu Chen, Binjie Qin &middot; arXiv, listed 1 Dec 2026</p>
+    <p>On EchoNet-Dynamic, the method reached R&sup2; = 0.808 from a single view, rising to 0.819 with six-view test-time augmentation. I saw only the listing entry; the heading above is a description from it, not the paper's exact title.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43112903/" target="_blank" rel="noopener">Augmented reality-integrated intraoperative navigation for glenoid guide-wire targeting in reverse total shoulder arthroplasty</a></h3>
+    <p class="meta">Dey Hazra RO, Hayta A, Paksoy A, &hellip; Akgun D &middot; Bone Joint J 108-B(12):1462&ndash;1468, 1 Dec 2026 &middot; <a href="https://doi.org/10.1302/0301-620X.108B12.BJJ-2025-1741.R1" target="_blank" rel="noopener">doi</a></p>
+    <p>In a prospective study of 33 patients, simulated (undrilled) K-wire placement was compared with and without AR navigation. Mean inclination deviation fell from 4.9&deg; to 0.7&deg; for experienced surgeons and from 8.6&deg; to 1.1&deg; for less experienced surgeons. AP and SI deviations also fell.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>I found no new announcements from the last few days by Butterfly, Exo, Clarius, Moon Surgical, Intuitive, Medtronic or the robotic-ultrasound start-ups. The most recent items were already reported: Philips Skylight (18 Nov), Ropca's FDA clearance and Dopl's seed round. A Clarius release about 30 AI models in App 13.1 appeared in search results, but I could not confirm its date (see Other Links). LinkedIn searches returned only older telesurgery posts on MicroPort Toumai, Sovato and Shanghai&ndash;London, and none from the past week could be verified. X searches returned nothing usable.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>Now &ndash; 2 Dec:</strong> RSNA 2026 in Chicago, with GE HealthCare ultrasound sessions at booth 8349.</li>
+    <li><strong>2&ndash;3 Dec:</strong> the FDA public workshop on robotic devices with autonomous or remote-teleoperation capabilities (reported previously).</li>
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on telesurgery and autonomy (reported previously).</li>
+    <li><strong>15 Feb 2027</strong> (beyond the six-week window, noted because it fits closely): <a href="https://www.asme.org/Publications-Submissions/Journals/Administration/Call-for-Papers/Special-Issue-on-Applications-of-Networked-Virtual-Augmented-and-Mixed-Reality-in-Medical-Diagnostics-and-Therapy" target="_blank" rel="noopener">ASME JESMDT special issue on networked VR/AR/MR in medical diagnostics and therapy</a>. Topics include telemedicine, haptic interfaces, image-guided interventions and digital twins.</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.22541/authorea.15013008/v1" target="_blank" rel="noopener">The Effect of Virtual Reality and Haptic Feedback on the Learning Curve for Ultrasound-Guided PIV Catheter Insertion</a> (Catwell N, Olivares A, Zine Y, et al.; Authorea preprint). Could not open (403). The Crossref abstract describes a 31-novice randomized study in which haptics gave more consistent needle angulation.</li>
+    <li><a href="https://www.auntminnie.com/clinical-news/ultrasound/news/16050255/clarius-mobile-health-clarius-expands-handheld-ultrasound-app-to-30-ai-models" target="_blank" rel="noopener">Clarius expands handheld ultrasound app to 30 AI models</a> (AuntMinnie). Could not open (403), and the date is unconfirmed.</li>
+    <li><a href="https://doi.org/10.1145/3821244.3821368" target="_blank" rel="noopener">Field Recognition Pipeline for Teleoperation of Smart Robots</a> (Fukushige S, Yanagimuro A; ICCAI 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/samyrad69721.2026.11802030" target="_blank" rel="noopener">Towards AI-Assisted Surgical Education: Design and Preliminary Validation of a Wearable Haptic Wristband</a> (Vargas-Cuadros AF, et al.; SAMYRAD 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1016/j.jsamd.2026.101305" target="_blank" rel="noopener">Wearable haptic interfaces: actuation mechanisms, functional materials, and system integration</a> (Wei C, Zhang D; J Sci Adv Mater Devices). Review; no abstract in the record.</li>
+    <li><a href="https://arxiv.org/abs/2611.39633" target="_blank" rel="noopener">Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models</a> (Yi Z, Hertzberg J, Atzmueller M; arXiv). Seen only in a listing summary.</li>
+  </ul>
+</main>
+</body>
+</html>
