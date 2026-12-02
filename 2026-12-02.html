@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-02</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-02</h1>
+  <p class="sub">The top items are a 72-person study finding that VR point-cloud views beat RGB video for supervising and correcting a fleet of robot arms, an AR system that lets operators preview and edit a robot's planned trajectory before it moves, and intraoperative ultrasound localization microscopy that predicted complications after brain revascularization. The FDA workshop on autonomous and remotely teleoperated robotic devices starts today. Sources checked: the cs.RO, eess.IV and cs.HC new listings (only partly read), PubMed (last three days, three queries), Crossref (two of five queries; three were rate-limited), and web searches for news, companies and social posts. Google Scholar again redirected to a Google interstitial, and the arXiv API returned 403. It was a quiet day.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound &amp; robotics</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.02316" target="_blank" rel="noopener">Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators</a></h3>
+    <p class="meta">Enes Ulas Dincer, Gokay Toga, Atilla Alp Yavuz, Alexandra Nick, Barbara Deml, Gerhard Neumann (KIT) &middot; arXiv, 1 Dec 2026</p>
+    <p>Across three studies with 72 participants, the authors compared desktop RGB, VR RGB and VR point-cloud supervision interfaces, three ways of correcting the robot, and fleets of one to nine robots. The VR point-cloud view gave more recoveries and shorter corrections than either RGB view, and kinesthetic teaching led to more recoveries than a motion controller. Larger fleets lowered coverage and delayed help. Policies fine-tuned on the intervention data outperformed the base policies, though the abstract gives no success rates.</p>
+    <p><em>Why it matters:</em> it gives controlled evidence that 3D MR views help when a remote operator steps in, which bears on how one expert might oversee several semi-autonomous ultrasound robots.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.00146" target="_blank" rel="noopener">ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation</a></h3>
+    <p class="meta">Yuan Fang, Han Xue, Cewu Lu, Chuan Wen (SJTU) &middot; arXiv, 30 Nov 2026</p>
+    <p>ARISE draws the policy's next action chunk as a registered end-effector trajectory in AR, and the operator can edit it before the robot executes. The edits are used to fine-tune the policy or to train a small residual predictor on top of a frozen base policy. Across three real-robot tasks, mean success rose from 10.6% to 91.9% with fine-tuning and to 85.3% with the residual approach, within two update rounds.</p>
+    <p><em>Why it matters:</em> showing a robot's intended trajectory before it moves is close to a model-mediated display of the robot's plan, and it suggests a way to correct autonomous probe paths with little data.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43119979/" target="_blank" rel="noopener">Ultrasound localization microscopy assessment of intraoperative subcortical brain microvasculature in patients undergoing cerebral revascularization</a></h3>
+    <p class="meta">Zhong C, Wang F, Zhang X, Yan J, et al. &middot; Communications Medicine 6:631 (2026; newly indexed in PubMed) &middot; <a href="https://doi.org/10.1038/s43856-026-01860-8" target="_blank" rel="noopener">doi:10.1038/s43856-026-01860-8</a></p>
+    <p>This prospective three-centre study imaged 37 Moyamoya patients intraoperatively with ULM. A larger rise in vessel density (adjusted OR 1.24) and a larger drop in flow velocity (adjusted OR 0.58) were associated with postoperative complications, with AUCs of 0.93 and 0.90.</p>
+    <p><em>Why it matters:</em> it shows super-resolution ultrasound giving useful readings in the operating room, which connects to intraoperative ultrasound in your brain-surgery work.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.01101" target="_blank" rel="noopener">Exploring Factors in Physical Therapist-Patient Interaction for Neurorehabilitation Robotics</a></h3>
+    <p class="meta">Jia Quan Loh, Vincent Crocher, Marlena Klaic, Denny Oetomo, Ying Tan (Melbourne) &middot; arXiv, 1 Dec 2026 (submitted to ICORR 2027)</p>
+    <p>The authors reanalysed a dataset of seven trainee physiotherapist pairs and compared five input sets for reconstructing the torques a therapist applies. Joint position plus velocity worked best, and adding time helped little. Even the best reconstructions fell outside the variability seen across repeated demonstrations by the same trainee, so a lot of the therapist's haptic behaviour is not captured by simple kinematic models.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.00389" target="_blank" rel="noopener">iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation</a></h3>
+    <p class="meta">Miguel Rojas, Mauricio Araya &middot; arXiv, 30 Nov 2026 (IEEE ICDL 2026)</p>
+    <p>This open-source bridge connects the iCub humanoid to LeRobot, using a low-cost VR teleoperation interface that records proprioception, gaze and tactile data. It has been validated only as a single-arm proof of concept in MuJoCo, and the paper reports no numbers.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; medical robotics</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43114700/" target="_blank" rel="noopener">Exploratory Preclinical Evaluation of the Dexter Robotic Surgical System for Procedures in Small Cavities</a></h3>
+    <p class="meta">Krebs TF, Saltner A, Durmaz LO, Mehdorn AS, et al. &middot; Int J Med Robot Comput Assist Surg, Dec 2026 &middot; <a href="https://doi.org/10.1002/rcs.70258" target="_blank" rel="noopener">doi:10.1002/rcs.70258</a></p>
+    <p>Eight participants sutured with the Dexter robot inside eight boxes ranging from about 15.75&nbsp;L down to 106&nbsp;mL. They completed the task in every box, but only with substantial off-label adaptations, and external arm collisions increased as the workspace shrank. I saw only a summary of this abstract.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.00278" target="_blank" rel="noopener">A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures</a></h3>
+    <p class="meta">Yumeng Cai, Lu Gan, Yunxiang Zhang, Xiaojie Wang, Yitong Zhou &middot; arXiv, 30 Nov 2026 (ROBIO 2026)</p>
+    <p>The manipulator has a pneumatic upper segment and a tendon-driven lower segment, with six inputs in total. A decision-tree regressor maps six-channel fibre Bragg grating shifts to piecewise constant-curvature shape parameters. The reconstructed centreline had a mean error of 1.74&nbsp;mm against motion capture. The target applications are minimally invasive surgery and robot-assisted intubation.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.01739" target="_blank" rel="noopener">PhantomGate: A compute-matched test of when unlabeled video pays off in surgical instrument segmentation</a></h3>
+    <p class="meta">Niran Nataraj, Kenji Kawashima &middot; arXiv, 1 Dec 2026</p>
+    <p>On the EndoVis-2018 clasper, longer training alone explains 71% of a student's apparent advantage over its teacher, which the authors call a "phantom gain". Compared with a compute-matched supervised control, pseudo-labelled video still added 0.044&nbsp;AP on Robust-MIS and 0.026&nbsp;AP on the clasper over ten seeds. Their PhantomGate rule, which needs 50 expert masks, rejects students that do not actually beat the control.</p>
+    <p><em>Why it matters:</em> it gives a cheap check for whether self-training on unlabelled ultrasound or surgical video is really helping.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.02192" target="_blank" rel="noopener">Beyond perceptual quality: estimating the fidelity of surgical video restoration from imperfect re-observations</a></h3>
+    <p class="meta">Bowen Xiang, Xiao Yu, Mingze Xu, Sunny Gu, et al. &middot; arXiv, listed 2 Dec 2026</p>
+    <p>ACE-D estimates how faithful a restored surgical video is without ground truth. On 88 test videos it ranked restoration methods 4.6 points better than LPIPS and 17.2 points better than warped-reference MSE. On 398 real targets, warped-reference MSE wrongly scored Gaussian smoothing as an improvement 57&ndash;75% of the time, whereas ACE-D never did. I saw only the listing entry.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43111482/" target="_blank" rel="noopener">Augmented reality for minimally invasive partial nephrectomy: a systematic review and meta-analysis</a></h3>
+    <p class="meta">Dipinto P, Santarelli V, Bisegna C, Corvino R, et al. &middot; J Robot Surg 20:1276, 30 Nov 2026 &middot; <a href="https://doi.org/10.1007/s11701-026-04255-y" target="_blank" rel="noopener">doi</a></p>
+    <p>The review covers eight studies with 540 patients, two of them RCTs. AR was associated with more selective clamping (RR 2.80) and 16 minutes less operative time, but blood loss, complications and positive margins did not differ.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43112652/" target="_blank" rel="noopener">Artificial intelligence in burn depth assessment: From pixel classification to surgical decision-making</a></h3>
+    <p class="meta">Mustehsan MA, Shehzad MM, Abid A, Viqar I, Jabeen S &middot; Burns 53:108212 (2026) &middot; <a href="https://doi.org/10.1016/j.burns.2026.108212" target="_blank" rel="noopener">doi</a></p>
+    <p>This systematic review covers nine studies using RGB, hyperspectral or multispectral imaging. Across the eight burn-depth studies, sensitivity ranged from 80.5% to 96.7% and specificity from 71% to 100%, but every study had a high risk of bias.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>I found no new announcements dated within the last few days from the ultrasound companies (Butterfly, Clarius, Exo, GE HealthCare, Philips) or the surgical-robotics firms (Moon Surgical, Intuitive, Medtronic, Sovato, Proximie). Medtronic's roughly $700M Cornerstone Robotics deal turned up in searches, but it dates from <a href="https://news.medtronic.com/2026-09-01-Medtronic-Announces-Strategic-Partnership-with-Cornerstone-Robotics-to-Further-Expand-Global-Access-to-Robotic-Assisted-Surgery" target="_blank" rel="noopener">1 Sep 2026</a> and I am noting it only for reference. Searches of LinkedIn and X returned profiles and older posts, with no verifiable posts from the past week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>Today &ndash; 3 Dec:</strong> the FDA CDRH hybrid public workshop on robotic devices with autonomous or remote-teleoperation capabilities (reported previously). The event page still described the agenda as forthcoming.</li>
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1061/jcemd4.coeng-19233" target="_blank" rel="noopener">Context-Sensitive Visual Feedback for Construction Teleoperation to Enhance Situational Awareness</a> (Chae Y, Gupta S, Ham Y; J Constr Eng Manage). Could not open (403). The Crossref abstract describes a 33-person VR study in which extra viewpoints reduced collisions in complex scenes.</li>
+    <li><a href="https://doi.org/10.1002/aisy.70667" target="_blank" rel="noopener">Remote Haptic Localization Through Wrist-Based Actuation: Experimental Characterization and Biomechanical Modeling</a> (Macklin AS, Liu P, Tymms C, Pezent E, et al.; Adv Intell Syst). Could not open (403). The Crossref abstract describes wrist vibrotactile cues that are felt at specific locations in the hand.</li>
+    <li><a href="https://doi.org/10.1109/icme66108.2026.11791506" target="_blank" rel="noopener">Embodied Multimodal World Modeling with 4D Scene Graphs for Long-Distance Teleoperation</a> (Xue Z, Lin Z, Ye S, Wang Y, et al.; IEEE ICME 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/ismsit70758.2026.11807571" target="_blank" rel="noopener">ROS 2 Real-Time Mapping And Proximity Alerts For Accident Scene Teleoperation</a> (Boudjemia AA, et al.; ISMSIT 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/icme66108.2026.11791923" target="_blank" rel="noopener">Ambient2Hap: Rendering Haptic Feedback via Somatosensory Electrical Stimulation from Ambient Cues in Virtual Reality</a> (Hu Y, et al.; IEEE ICME 2026). No abstract in the record.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/43117893/" target="_blank" rel="noopener">Training the Surgical Mind: How Mixed-Reality Simulation Training Shapes Neurosurgical Resident Approach Planning</a> (Lehmann S, et al.; Oper Neurosurg). Seen only as a PubMed summary.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/43115453/" target="_blank" rel="noopener">Advances in intraoperative chromogenic agents for anastomotic assessment in laparoscopic gastrointestinal surgery</a> (Liu Q, et al.; Front Surg). A review that covers ICG and discusses hyperspectral imaging as a dye-free alternative. Seen only as a PubMed summary.</li>
+  </ul>
+</main>
+</body>
+</html>
