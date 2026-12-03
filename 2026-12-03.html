@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-03</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-03</h1>
+  <p class="sub">The top items are EXOperation, a wearable "teach from within" interface that let one operator succeed in 94.7% of dexterous trials against 10.0% for conventional teleoperation of the same robot, a scoping review of tele-neurosurgery cases (distances up to about 3,000&nbsp;km), and a study putting the visual&ndash;haptic delay JND at about 11&nbsp;ms. Day 2 of the FDA workshop on autonomous and remotely teleoperated robots is today, with a YouTube webcast. Sources checked: the cs.RO, eess.IV and cs.HC new listings for 3 Dec, PubMed (entries from 30 Nov to 3 Dec, two queries; only the first 40 of 128 hits for the teleoperation query were read), Crossref (five queries), and web searches for news, companies and social posts. Google Scholar again redirected to a Google interstitial. It was a fairly quiet day for ultrasound.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound &amp; robotics</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.02910" target="_blank" rel="noopener">EXOperation: Teaching a Dexterous Robot Hand from Within</a></h3>
+    <p class="meta">Hughson Wong, Hongyi Fan, Yue Yang, Thomas Chang, Siddharth Ghodasara, et al. &middot; arXiv, listed 3 Dec 2026</p>
+    <p>The operator wears a 3D-printed 11-DoF robot hand mounted on a gravity-compensated arm and guides it directly, instead of teleoperating a separate robot. On an adapted POMDAR benchmark the operator succeeded in 303 of 320 trials (94.7%), against 34 of 340 (10.0%) when a second operator teleoperated the same robot. Mean successful completion time was 15.7&nbsp;s versus 41.3&nbsp;s. Policies trained on fewer than 100 demonstrations per task reached 70&ndash;80% success.</p>
+    <p><em>Why it matters:</em> it is a stark measure of how much is lost when the operator is decoupled from the end effector, which is the argument behind human teleoperation, where a person rather than a robot holds the probe.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43126086/" target="_blank" rel="noopener">Tele-neurosurgery: A scoping review of reported cases, technical feasibility, and safety considerations</a></h3>
+    <p class="meta">V&aacute;scones-Rom&aacute;n FF, Olazabal-Valera J, Fuentes-Garcia SJ, V&aacute;scones-Rom&aacute;n J, et al. &middot; Neurochirurgie 73(1):101904, epub 2 Dec 2026 &middot; <a href="https://doi.org/10.1016/j.neuchi.2026.101904" target="_blank" rel="noopener">doi</a></p>
+    <p>Fourteen studies (nine clinical or mixed, five preclinical) were included out of 1,539 records. Robotic teleoperation dominated (10 studies), operating distances reached about 3,000&nbsp;km, and only six studies reported latency. The strongest clinical evidence is for spinal robotic guidance. Cranial and neurovascular applications remain largely experimental.</p>
+    <p><em>Why it matters:</em> it is a compact evidence map for remote neurosurgery, and the gaps it finds in latency reporting are a useful citation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/tee.70481" target="_blank" rel="noopener">Visual&ndash;Haptic Temporal Discrimination in an Event-Driven VR Manipulation Task</a></h3>
+    <p class="meta">Manabu Ishihara &middot; IEEJ Trans Electr Electron Eng, Crossref record created 2 Dec 2026</p>
+    <p>Fifteen participants judged delays between visual and haptic events in a billiard task rendered with a PHANToM Omni. The reported just-noticeable difference was 10.85&nbsp;ms. I saw only the Crossref abstract.</p>
+    <p><em>Why it matters:</em> it gives a threshold for visual&ndash;haptic misalignment that matters when haptic and video streams travel separately over the network in a teleoperation system.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.03667" target="_blank" rel="noopener">WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning</a></h3>
+    <p class="meta">Liyou Zhou, Omar Faris, Sebastian Pattinson, Fulvio Forni (Cambridge) &middot; arXiv, listed 3 Dec 2026 (submitted to RA-L)</p>
+    <p>WARM-T maps the whole human arm onto a redundant robot arm using virtual model control, so null-space posture is controlled rather than only the end effector. The authors claim compliant, low-latency behaviour and use the data to train autonomous policies, but the abstract gives no numbers. Code is open source.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.33093/ijoras.2026.8.3.10" target="_blank" rel="noopener">Model Selection for Latency Prediction in Internet-Based Educational Robot Teleoperation: A Deployment-Oriented Review</a></h3>
+    <p class="meta">Youcef Mahboub, Ruzlaini Ghoni, Mohd Tarmizi Ibrahim &middot; Int J Robot Autom Sci, Crossref record created 3 Dec 2026</p>
+    <p>This review of 58 studies compares LSTM, GRU and Transformer predictors of network latency for teleoperation and recommends LSTM as the first baseline to deploy. I saw only the Crossref abstract.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43123883/" target="_blank" rel="noopener">Vibrotactile feedback for continuous encoding of direction and distance: Spatial resolution and online control</a></h3>
+    <p class="meta">Borg AL, Pedersen CK, Piazza C, Capsi-Morales P, et al. &middot; PLoS One 21(12):e0361698, 2 Dec 2026 &middot; <a href="https://doi.org/10.1371/journal.pone.0361698" target="_blank" rel="noopener">doi</a></p>
+    <p>A four-motor forearm band encoded direction and distance. In 18 participants the directional JND was 5.6&deg; at 45&deg; and 11&ndash;13&deg; at 0&deg; and 90&deg;. In a virtual navigation task with 12 participants, feedback significantly reduced deviation from the target.</p>
+    <p><em>Why it matters:</em> it offers a cheap way to cue probe direction and distance on the forearm of a human follower.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1007/s10055-026-01537-6" target="_blank" rel="noopener">From bench to bedside: the clinical translation of a mediated reality system for knee osteoarthritis</a></h3>
+    <p class="meta">Erin MacIntyre, Oscar Hutton, Roger Newport, Steve Frasca, et al. &middot; Virtual Reality, Crossref record created 3 Dec 2026</p>
+    <p>The team iteratively turned a lab-based video mediated-reality illusion into a clinic-ready system. In a randomized study of 34 people it gave no significant pain or exercise benefit over a no-illusion control. This is a useful negative result for translating MR into the clinic. I saw only the Crossref abstract.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; medical robotics</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04068" target="_blank" rel="noopener">Finite Element Modeling of Gliomas from Multimodal MRI for Biomechanical Analysis</a></h3>
+    <p class="meta">Enamul H. Bhuiyan, Md Mazder Rahman &middot; arXiv, listed 3 Dec 2026 (extends an ISMRM 2026 abstract)</p>
+    <p>An MRI-to-finite-element pipeline was run on 100 Erasmus Glioma cases with linear elasticity. Estimated glioma stiffness was 0.087&nbsp;kPa at the microscale and 1.06&nbsp;kPa at the macroscale. The authors say these values fall within ranges reported for MR elastography and AFM.</p>
+    <p><em>Why it matters:</em> it gives patient-specific stiffness priors that could support elastography or brain-shift modelling in glioma surgery.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43126682/" target="_blank" rel="noopener">Multiparametric Ultrasound in Chronic Kidney Disease: Biological Basis, Clinical Evidence, and Translational Challenges</a></h3>
+    <p class="meta">Huang W, Huang Q, Zhang L &middot; J Ultrasound Med, epub 2 Dec 2026 &middot; <a href="https://doi.org/10.1002/jum.70584" target="_blank" rel="noopener">doi</a></p>
+    <p>This narrative review covers B-mode, Doppler, shear-wave elastography, CEUS, microvascular imaging and ultrasound localization microscopy in CKD. It finds that SWE reflects chronic injury but is not specific for fibrosis, and it concludes that multiparametric ultrasound should complement rather than replace etiologic diagnosis.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43125907/" target="_blank" rel="noopener">Shear wave elastography and microvascular imaging of the spermatic cord before and after surgery for pediatric inguinal canal pathologies</a></h3>
+    <p class="meta">&Ccedil;avi&#351; T, &Uuml;nl&uuml; Ball&#305; SE, Aslan A, &Ccedil;avi&#351; M, et al. &middot; J Pediatr Urol 23(1):106371 &middot; <a href="https://doi.org/10.1016/j.jpurol.2026.106371" target="_blank" rel="noopener">doi</a></p>
+    <p>In 38 children, stiffness of the spermatic cord on the affected side was 11.0&nbsp;kPa before surgery against 7.2&nbsp;kPa on the healthy side. It fell to 8.7&nbsp;kPa four weeks after surgery, while the vascular index rose from 3.2% to 4.8%.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2609.16186" target="_blank" rel="noopener">Occupancy Network-Guided Autonomous Robotic Partial Nephrectomy</a></h3>
+    <p class="meta">Ethan Kilmer, Pit Henrich, Jiawei Ge, Paul M. Scheikl, Laura Connolly, et al. &middot; arXiv replacement, now marked as published in IEEE T-RO</p>
+    <p>A vision-guided autonomous robot resected tumours in hydrogel phantoms. Eight consecutive resections with 77 electrosurgical cuts all had negative margins, with a mean absolute margin error of 1.61 &plusmn; 0.48&nbsp;mm.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1038/s41598-026-82896-7" target="_blank" rel="noopener">Optimizing tumor resection: the added value of Raman spectroscopy in fluorescence-guided cancer surgery</a></h3>
+    <p class="meta">Lorraine J. Lauwerends, Bo E. Zweedijk, Senada Koljenovi&#263;, Sjors A. Koppes, et al. &middot; Scientific Reports, Crossref record created 3 Dec 2026</p>
+    <p>In 19 patients with oral or rectal cancer, ex vivo Raman depth profiling was combined with fluorescence margin imaging and resolved fluorescence false positives in non-malignant tissue. I saw only the Crossref abstract.</p>
+    <p><em>Why it matters:</em> it is another case for adding a spectroscopic channel to fluorescence guidance to cut false positives, the same argument as hyperspectral unmixing in 5-ALA glioma surgery.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43124352/" target="_blank" rel="noopener">Small-Molecule Far-Red Fluorescent Spray-on Probes Targeting Prostatic Acid Phosphatase for Fluorescence-Guided Surgery</a></h3>
+    <p class="meta">Rabinowitz Z, Deutsch-Williams RJ, Simpson GG, Noguchi S, et al. &middot; Bioconjug Chem, epub 10 Nov 2026 (newly indexed) &middot; <a href="https://doi.org/10.1021/acs.bioconjchem.6c00469" target="_blank" rel="noopener">doi</a></p>
+    <p>Three far-red probes targeting ACP3 kept nanomolar inhibitor potency. Applied topically, ACP3i-SulfoCy5 gave the best tumour-to-background contrast and clearly outlined margins in PC3-ACP3 tumour models. This is preclinical work.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43117663/" target="_blank" rel="noopener">Indocyanine green fluorescence-guided robot-assisted laparoscopic ureteral reconstruction for iatrogenic ureteral strictures after stone treatment</a></h3>
+    <p class="meta">Lu M, Wang P, Okpokiri UG, Mi X, et al. &middot; J Robot Surg 20(1):1285, 1 Dec 2026 &middot; <a href="https://doi.org/10.1007/s11701-026-04253-0" target="_blank" rel="noopener">doi</a></p>
+    <p>In 53 patients, ICG changed the intraoperative assessment in 48 (90.6%) and led to extra margin trimming in nine. The estimated stricture length was 4.11&nbsp;cm with ICG against 3.84&nbsp;cm under white light. There were no recurrent strictures over a median 16.5 months of follow-up.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43116143/" target="_blank" rel="noopener">Photodynamic diagnosis using oral 5-aminolevulinic acid in interval debulking surgery after neoadjuvant chemotherapy for advanced ovarian cancer: a case report</a></h3>
+    <p class="meta">Motohashi T, Shimada M, Tabata T &middot; Gynecol Oncol Rep 68:102254 &middot; <a href="https://doi.org/10.1016/j.gore.2026.102254" target="_blank" rel="noopener">doi</a></p>
+    <p>In a single patient, blue-light imaging found five more lesions than white light, with a sensitivity of 100% and a specificity of 46%, against 29% and 38% under white light. The low specificity shows the same false-positive problem seen with 5-ALA in the brain.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <div class="card">
+    <h3><a href="https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation" target="_blank" rel="noopener">FDA workshop on robots with autonomous or remote-teleoperation capabilities: day 2 today</a></h3>
+    <p class="meta">FDA CDRH &middot; page updated 1 Dec 2026</p>
+    <p>The event page now has an agenda and speaker bios. Day 2 runs from 10:00 to 16:00 ET today (7:00 to 13:00 Pacific), with a <a href="https://youtube.com/live/WtfTN29zLDY?feature=share" target="_blank" rel="noopener">YouTube live webcast</a>. The <a href="https://youtube.com/live/6Ufd1Y7cDYU?feature=share" target="_blank" rel="noopener">Day 1 stream</a> is also linked. The page does not yet mention a recording.</p>
+  </div>
+  <p>Otherwise I found little company news. Butterfly Network presented at the <a href="https://finviz.com/news/424349/butterfly-network-to-present-at-9th-annual-evercore-healthcare-conference-on-december-1-2026" target="_blank" rel="noopener">Evercore Healthcare Conference on 1 Dec</a>, but that is an investor fireside chat, not a product announcement. Searches also turned up an August 2026 <a href="https://www.medicaldesignandoutsourcing.com/haptics-remote-robotics-developer-dopl-technology/" target="_blank" rel="noopener">Medical Design &amp; Outsourcing profile of Dopl</a>, which I include as background. Dopl's remote ultrasound robot uses a 6-DoF haptic controller, a patient-side safety loop that does not depend on the network, and patient-side vision. The company reports scans from more than 3,000 miles away and from an ambulance over 5G. I found nothing new from Clarius, Exo, GE HealthCare or Philips. Searches of LinkedIn and X returned only profiles and older material, with no verifiable posts from the past week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>Today &ndash; 3 Dec:</strong> day 2 of the FDA workshop (see above).</li>
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1109/tmech.2026.3750551" target="_blank" rel="noopener">Ultrasound-Guided Robotic Tissue Deformation Compensation Based on Autonomous Navigation With Real-Time Registration</a> (Chen T, Hou L, Zhang Y, Chen W, et al.; IEEE/ASME T-Mech). No abstract in the Crossref record. Likely worth opening.</li>
+    <li><a href="https://www.beckershospitalreview.com/supply-chain/fda-weighs-framework-for-autonomous-medical-robots/" target="_blank" rel="noopener">FDA weighs framework for autonomous medical robots</a> (Becker's Hospital Review). Could not open (403).</li>
+    <li><a href="https://arxiv.org/abs/2612.01678" target="_blank" rel="noopener">LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation</a> (Zhu T, et al.). Seen only as a summary of the cs.RO listing. It reportedly contains 14,510 demonstrations collected by immersive whole-body teleoperation.</li>
+    <li><a href="https://doi.org/10.1109/icgi74027.2026.11811606" target="_blank" rel="noopener">My PET Haptic: Unleashing Passive Encountered-Type Haptic Devices</a> (Moreira A, et al.; ICGI 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1145/3821244.3821368" target="_blank" rel="noopener">Field Recognition Pipeline for Teleoperation of Smart Robots</a> (Fukushige S, Yanagimuro A). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.51202/9783181024768-195" target="_blank" rel="noopener">Where is my robot going? A mixed-reality interface for visualizing autonomous agricultural robot missions</a> (Langer ML, et al.; LAND.TECHNIK 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1145/3858613" target="_blank" rel="noopener">XR-FOG: A Mixed Reality Framework for Freezing of Gait Rehabilitation and Usability Evaluation</a> (Chitti E, et al.; ACM Trans Comput Healthc). Seen only as a summary of the Crossref record.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/43111635/" target="_blank" rel="noopener">Letter on prostatic fibrosis and periurethral tissue stiffness</a> (Zhu P, et al.; World J Urol). No abstract available.</li>
+  </ul>
+</main>
+</body>
+</html>
