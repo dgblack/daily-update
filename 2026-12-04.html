@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-04</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-04</h1>
+  <p class="sub">The top items are a risk-sensitive "theory of mind" partner that compensates uplink delay in teleoperation, a tele-ultrasound echo-training study with a handheld probe, a real-time CT-based ultrasound simulator running at about 46&nbsp;fps, and a Moore &amp; Klotz review of MRI and micro-ultrasound for prostate screening. Sources checked: the cs.RO, eess.IV, cs.HC and physics.med-ph new listings for 4 Dec, PubMed (entries from 1 to 4 Dec, two queries, 75 hits), Crossref (four of six queries; two were rate-limited), and web searches for news, companies and social posts. Google Scholar again redirected to a Google interstitial, and Semantic Scholar returned HTTP 429. Industry news was quiet.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.06236" target="_blank" rel="noopener">Compensating for Time Delay in Risk-Sensitive Teleoperation</a></h3>
+    <p class="meta">Mason O. Smith, Ash Srivastava, Chinmay Amrutkar, Wenlong Zhang (ASU) &middot; arXiv, listed 4 Dec 2026</p>
+    <p>The authors extend Risk-Sensitive Theory of Mind to continuous spaces and use a mixture of Soft Actor-Critic policies to predict what the operator intends, which offsets the uplink delay. In a between-subjects study with 14 participants driving a TurtleBot&nbsp;4, the risk-sensitive partner agreed more closely with operator commands and was rated more trustworthy, without hurting task performance.</p>
+    <p><em>Why it matters:</em> it predicts intent instead of modelling the environment, which complements model-mediated approaches to delay. It also measures trust, an outcome worth adding to human-teleoperation studies.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43121997/" target="_blank" rel="noopener">Feasibility and educational effect of tele-ultrasound to improve echocardiographic image quality for cardiology fellows</a></h3>
+    <p class="meta">Usuku H, Oike F, Yamada T, Fujisue K, et al. &middot; Eur Heart J Imaging Methods Pract, epub 17 Nov 2026 (indexed this week) &middot; <a href="https://doi.org/10.1093/ehjimp/qyag198" target="_blank" rel="noopener">doi</a></p>
+    <p>Fourteen learners (8 fellows and 6 novices) scanned with a Vscan Air SL handheld probe while 12 expert sonographers guided them through a Teladoc cart. The fellows' image-quality score rose from 2.08 at baseline to 2.86 after remote training, and to 3.33 with real-time remote guidance. The scores stayed below those of the experts. The study was funded in part by GE HealthCare Japan.</p>
+    <p><em>Why it matters:</em> it is a clean baseline for verbal and video tele-guidance of a novice, the condition that human teleoperation aims to beat.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.05790" target="_blank" rel="noopener">ARUS: A Real-Time Ultrasound Simulator</a></h3>
+    <p class="meta">Cindy M. Solano-Cordero, Nerea Encina-Baranda, Mailyn P&eacute;rez-Liva, et al. &middot; arXiv physics.med-ph, listed 4 Dec 2026</p>
+    <p>ARUS renders B-mode echocardiography from patient CT at about 46&nbsp;fps on an RTX&nbsp;5090. Speckle depends on probe pose, and the simulator models rib and lung shadowing. Against element-level SIMUS simulations, the myocardial depth profile differed by 0.68&nbsp;dB RMS. Standard views passed anatomical checks in 86&ndash;100% of a 64-model library. The authors target training and the development of probe guidance.</p>
+    <p><em>Why it matters:</em> a pose-dependent simulator this fast could stand in for the patient side when testing tele-ultrasound guidance or training scanning policies.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43132686/" target="_blank" rel="noopener">Imaging in Prostate Cancer Screening &ndash; MRI and Micro Ultrasound</a></h3>
+    <p class="meta">Moore CM, Klotz L &middot; Eur Urol Focus, epub 3 Dec 2026 (review) &middot; <a href="https://doi.org/10.1016/j.euf.2026.10.001" target="_blank" rel="noopener">doi</a></p>
+    <p>The review restates that MRI after a raised PSA reduces the detection of indolent cancer while keeping detection of significant cancer, and lets at least one in three men avoid biopsy. It presents micro-ultrasound as a lower-cost option for deciding on biopsy and targeting lesions. It reports no new trial data.</p>
+    <p><em>Why it matters:</em> it is a current, citable statement from a leading proponent of micro-ultrasound on its role in screening.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.05862" target="_blank" rel="noopener">A Shared Control Architecture for In-Space Satellite Servicing</a></h3>
+    <p class="meta">Maximilian M&uuml;hlbauer, Michael Panzirsch, Bernhard Brunner, Roberto Lampariello, et al. (DLR) &middot; arXiv, listed 4 Dec 2026</p>
+    <p>The architecture keeps a human in the loop for the difficult phases of manipulation, using transparent and stable teleoperation controllers, force cues from the remote site, and virtual fixtures that can be built from a few points and used either in direct teleoperation or autonomously. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43131220/" target="_blank" rel="noopener">Illusory Pulling Perception Induced by Asymmetric Vibration Stimuli: A Review From Device Engineering to Human Perception</a></h3>
+    <p class="meta">Tanabe T &middot; IEEE Trans Haptics, epub 3 Dec 2026 &middot; <a href="https://doi.org/10.1109/TOH.2026.3760177" target="_blank" rel="noopener">doi</a></p>
+    <p>This narrative review covers how asymmetric vibration creates an illusion of being pulled: devices, perceptual characteristics, mechanisms, and uses in directional cueing. It tries to reconcile discrepancies between studies.</p>
+    <p><em>Why it matters:</em> ungrounded pulling cues are a candidate for giving directional guidance to a human follower without a grounded device.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/jmar.70000" target="_blank" rel="noopener">Design of a Double-CMG Mechanism for Unidirectional Ungrounded Torque in Wearable Haptic Devices</a></h3>
+    <p class="meta">Jingyan Ling, Liang He, Haoyong Yu &middot; J Mechanisms Robotics, Crossref record created 4 Dec 2026</p>
+    <p>A pair of control-moment gyroscopes produces sustained torque in one direction for a wearable device. The authors report 100% sign consistency across torque levels. I saw only the Crossref abstract.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43131251/" target="_blank" rel="noopener">Evaluation of Visual Guides for Out-of-View Objects in Wearable Augmented Reality</a></h3>
+    <p class="meta">Choi I, Jeong H, Hong S, Shin C &middot; IEEE Comput Graph Appl, epub 3 Dec 2026 &middot; <a href="https://doi.org/10.1109/MCG.2026.3760021" target="_blank" rel="noopener">doi</a></p>
+    <p>A study with 25 participants compared a 3D arrow, a dot path, a new zone-based guide and no guide. The dot path performed best overall and degraded least when targets extended beyond eye level.</p>
+    <p><em>Why it matters:</em> it gives evidence for how to point an MR follower to a probe target that is out of view.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; elastography</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.06082" target="_blank" rel="noopener">Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis</a></h3>
+    <p class="meta">Jin Yang, Benjamin Tran, Jing Wang, Ming Chao, Tian Liu &middot; arXiv eess.IV, listed 4 Dec 2026</p>
+    <p>RA-HMIL is a weakly supervised, patient-level lung-ultrasound classifier built on an ultrasound foundation model, with temporal and spatial transformers and attention weighted by reliability. On two public datasets it beat seven MIL baselines for COVID-19 detection and for abnormal versus healthy lungs. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.05806" target="_blank" rel="noopener">In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions</a></h3>
+    <p class="meta">Yanglei Wu, Yishi Wang, Jakob Schattenfroh, Tom Meyer, et al. (Sack group, Charit&eacute;) &middot; arXiv physics.med-ph, listed 4 Dec 2026</p>
+    <p>3D multifrequency MRE at 1&nbsp;mm isotropic resolution was performed in 28 healthy adults. Global shear-wave speed fell by 0.011&nbsp;m/s per decade of age. A companion paper from the same group (<a href="https://arxiv.org/abs/2612.05822" target="_blank" rel="noopener">arXiv 2612.05822</a>) suppresses blood signal in liver MRE, which lowered low-frequency shear-wave speed by about 9%.</p>
+    <p><em>Why it matters:</em> these are reference brain stiffness values relevant to elastography-informed glioma surgery.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43122305/" target="_blank" rel="noopener">Snapshot near-infrared hyperspectral imaging for blood oxygen saturation estimation</a></h3>
+    <p class="meta">Tran M, Bryarly M, Ali A, Fei B &middot; J Biomed Opt 31(12):126001, epub 1 Dec 2026 &middot; <a href="https://doi.org/10.1117/1.JBO.31.12.126001" target="_blank" rel="noopener">doi</a></p>
+    <p>A 16-band snapshot camera (600&ndash;860&nbsp;nm) imaged sheep blood in phantoms 1&ndash;5&nbsp;mm deep. A deep-learning estimator had the lowest error of five methods, at 4.0 &plusmn; 3.7 percentage points of SO<sub>2</sub>, with an integration time under 100&nbsp;ms.</p>
+    <p><em>Why it matters:</em> snapshot HSI at video rate is what intraoperative hyperspectral guidance needs, and the deep-learning inversion is similar in spirit to fluorescence unmixing.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43132754/" target="_blank" rel="noopener">Lights-on cancer surgery enabled by a single-chip, dual-gain Color-NIR camera</a></h3>
+    <p class="meta">Shen L, Gao B, Wang F &middot; Light Sci Appl, epub 4 Dec 2026 (letter) &middot; <a href="https://doi.org/10.1038/s41377-026-02569-y" target="_blank" rel="noopener">doi</a></p>
+    <p>A filter-mosaic sCMOS sensor with parallel high- and low-gain readout gives co-registered colour and NIR fluorescence images under normal surgical lighting. The authors show lung and breast cancer cases. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1097/nh9.0000000000000005" target="_blank" rel="noopener">Repurposing clinically available near-infrared imaging systems for targeted fluorescence-guided surgery</a></h3>
+    <p class="meta">Mabrooka Kazi, Makenna L. Brown, Shravan Gowrishankar, Michael Topf, et al. &middot; J Am Head Neck Soc, Crossref record created 3 Dec 2026</p>
+    <p>A low-cost ICG-type NIR system detected panitumumab-IRDye800CW in all 14 head and neck cancer patients, with a mean tumour-to-background ratio of about 1.89. I saw only the Crossref abstract. A separate phase I/II trial of <a href="https://pubmed.ncbi.nlm.nih.gov/43128379/" target="_blank" rel="noopener">tozuleristide in oral cancer</a> (Pan C, et al.) saw tumour fluorescence in only 4 of 8 patients.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04906" target="_blank" rel="noopener">TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing</a></h3>
+    <p class="meta">Baojun Guo, Yingtian Xu, Yi Liu, Liangsong Lu, et al. &middot; arXiv cs.CV/cs.RO, listed 4 Dec 2026</p>
+    <p>The system fuses stereo vision with electromagnetic sensing at the wrist and tactile gloves, supervised by optical motion capture over 161 sessions. Compared with a stereo EgoHand baseline, PA-MPJPE fell by 27.5%.</p>
+    <p><em>Why it matters:</em> robust hand pose under occlusion is useful for tracking a sonographer's grip on the probe.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04626" target="_blank" rel="noopener">Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation</a></h3>
+    <p class="meta">Lorenzo Borghi, Federico Bolelli &middot; arXiv, listed 4 Dec 2026</p>
+    <p>Eight AI agents and four expert annotators segmented 947 targets across CT, CBCT, MRI and laparoscopic video. The best agent reached a Dice of 0.669, against 0.716 for the humans, at about $0.18 per mask. Correcting agent masks took 63% of the time needed to annotate from scratch.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>It was a quiet day. The FDA workshop on robots with autonomous or remote-teleoperation capabilities finished yesterday, and I found no post-event summary or recording yet; the <a href="https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation" target="_blank" rel="noopener">event page</a> is the place to watch (reported previously). I found no new announcements from Butterfly, Clarius, Exo, Philips, Dopl or the telesurgery companies in the past day or two. Searches of LinkedIn and X returned only profile pages and older material, with no verifiable posts from this week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results, as metadata records without abstracts, or in a summary. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1109/metroxraine70721.2026.11808139" target="_blank" rel="noopener">A Framework for Bimanual VR Teleoperation of Robotic Systems with Integrated Hybrid Motion Control and Digital Twin</a> (Droxner L, et al.; IEEE MetroXRAINE 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/metroxraine70721.2026.11808106" target="_blank" rel="noopener">Neuromorphic Haptic Feedback for Precision Robotic Grasping and Force Modulation via FBG Sensors in Virtual Reality-Based&hellip;</a> (Profili A, et al.; IEEE MetroXRAINE 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1038/s41551-026-01840-2" target="_blank" rel="noopener">Acoustic paint for ultrasound-guided surgery</a> (Jiang Y, Sun L; Nature Biomedical Engineering). No abstract in the Crossref record. Likely worth opening.</li>
+    <li><a href="https://doi.org/10.33093/ijoras.2026.8.3.9" target="_blank" rel="noopener">LSTM-Based Latency Prediction Framework for Educational Cloud Robotics: The MyRobot Platform</a> (Mahboub Y, et al.). This is a companion to yesterday's latency review, and it is architectural only, with no experiments.</li>
+    <li><a href="https://arxiv.org/abs/2612.05756" target="_blank" rel="noopener">DexTacHIL-RL</a> (Wang, Zhu, Lai, Hashimoto). Human intervention in visuo-tactile RL, compared against teleoperation. Seen only as a summary of the cs.RO listing.</li>
+    <li><a href="https://arxiv.org/abs/2612.05666" target="_blank" rel="noopener">Thor2</a> (Li, Zhang, Wang, et al.). Force-aware humanoid control from VR motion capture. Seen only as a summary of the cs.RO listing.</li>
+    <li><a href="https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-introduces-viewpoint-ultra-to-help-unify-ultrasound-workflows-across-the-enterprise" target="_blank" rel="noopener">GE HealthCare introduces ViewPoint Ultra to help unify ultrasound workflows across the enterprise</a> (reportedly 23 Nov 2026). Seen only as a search result; not opened.</li>
+  </ul>
+</main>
+</body>
+</html>
