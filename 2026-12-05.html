@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-05</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-05</h1>
+  <p class="sub">The top items are a randomised feasibility trial of AR-guided robot setup training from UCL, a method that compensates latency in mobile AR by enlarging hit targets, a Jiangsu expert consensus on 5G remote robotic thoracic surgery, and an NIR agent that finds glioma residue missed by 5-ALA. It is Saturday, so there was no new arXiv listing; the arXiv items below come from an API search of 3 Dec submissions. Other sources: PubMed (two queries for December, abstracts read through E-utilities), Crossref (five of six queries; one returned HTTP 429), and web searches for news, companies and social posts. Google Scholar again redirected to a Google interstitial. Industry news and social media were quiet.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#remote">Remote health</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43137788/" target="_blank" rel="noopener">Augmented reality versus conventional training in robotic setup (ARCTICS): a randomised controlled feasibility trial</a></h3>
+    <p class="meta">Shakir T, Lingam G, Boal M, Hassouna M, Ryan G, et al. (UCL) &middot; Surg Endosc, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00464-026-13557-z" target="_blank" rel="noopener">doi</a></p>
+    <p>Forty-two residents and attending surgeons with no robotic experience were randomised 1:1 to self-directed training with an AR headset or to training led by a trainer. Every session was completed; 2 of 21 AR sessions needed a headset reboot. Mean checklist scores were 74.2% with AR and 64.4% conventionally (difference 9.8%, 95% CI 2.4&ndash;17.3), a comparison the authors call exploratory. AR training took slightly longer (median 48 vs 45&nbsp;min).</p>
+    <p><em>Why it matters:</em> it is randomised evidence that headset guidance without a trainer can teach a physical setup task, which supports MR guidance of novice operators.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1007/s10055-026-01552-7" target="_blank" rel="noopener">GAIAR: geometric latency compensation for augmented reality games</a></h3>
+    <p class="meta">Tristan Braud, Lik-Hang Lee, Anlan Zhang, Xiangan Tian, et al. &middot; Virtual Reality (Springer), Crossref record created 4 Dec 2026</p>
+    <p>GAIAR enlarges the touch-collision boxes of virtual targets in proportion to the measured network latency, so the user still hits a target that has moved on screen. In a study with 20 participants and up to 300&nbsp;ms of latency, completion time fell by 34.3% and failed attempts fell by a factor of 3.3. I read only the abstract in the Crossref record.</p>
+    <p><em>Why it matters:</em> it compensates delay on the human side, not with a model of the environment, which is a cheap complement to model-mediated teleoperation for target-based MR interfaces.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/prm2.70054" target="_blank" rel="noopener">Jiangsu expert consensus on the implementation of 5G-enabled remote robotic thoracic surgery</a></h3>
+    <p class="meta">Xiaojun Wang, Rong Yin, Hao Xu, Zeng Chen, et al. &middot; Precision Medical Sciences, Crossref record created 3 Dec 2026</p>
+    <p>A multidisciplinary panel gives recommendations in eight areas: technical requirements, staffing, workflow, safety, ethics and quality control. It restricts remote robotic thoracic surgery to qualified institutions with validated communication links. The abstract gives no numbers.</p>
+    <p><em>Why it matters:</em> it arrives in the same week as the FDA workshop on teleoperated robots and shows how Chinese regional bodies are writing operational rules for remote surgery.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43134761/" target="_blank" rel="noopener">Orthogonal NIR guidance identifies PpIX-occult glioma and enables depth-extended photodynamic therapy after resection</a></h3>
+    <p class="meta">Zhang H, Sudlow GP, Mixdorf M, Blasi N, Gautam KS, et al. (UT Southwestern, WashU) &middot; Bioeng Transl Med, epub 2 Dec 2026 &middot; <a href="https://doi.org/10.1002/btm2.70202" target="_blank" rel="noopener">doi</a></p>
+    <p>In glioma cell and mouse models, the NIR agent LS301 colocalised with 5-ALA-induced PpIX and also revealed residual tumour that 5-ALA guidance missed. After resection, combined photodynamic therapy at 625 and 793&nbsp;nm gave 100% survival at day 22, against 45% for LS301 alone, 17% for 5-ALA alone and 0% untreated. A senior author invented LS301.</p>
+    <p><em>Why it matters:</em> it gives a second, NIR channel for PpIX-negative tumour, the gap that hyperspectral PpIX unmixing also targets. These are preclinical results only.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43136201/" target="_blank" rel="noopener">Registration methods for augmented reality in laparoscopic surgery</a></h3>
+    <p class="meta">Liu Y, Cao K (Fudan University) &middot; Minim Invasive Ther Allied Technol, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.1080/13645706.2026.2769480" target="_blank" rel="noopener">doi</a></p>
+    <p>This structured review covers 3D&ndash;2D, 3D&ndash;3D, volume-to-surface, biomechanical, energy-based and learning-based registration for laparoscopic AR. It concludes that clinical use needs real-time non-rigid alignment, robustness to partial views and standardised validation, and it favours hybrid physics and learning methods. It pools no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43138544/" target="_blank" rel="noopener">A Human-Centered Mixed-Reality Application for Augmentative and Alternative Communication and Environmental Control via Eye Gaze: Usability Study</a></h3>
+    <p class="meta">Psoroulas G, Randazzo M, Salatino C, et al. (Fondazione Don Carlo Gnocchi) &middot; JMIR Rehabil Assist Technol, 4 Dec 2026 &middot; <a href="https://doi.org/10.2196/106550" target="_blank" rel="noopener">doi</a></p>
+    <p>Twelve adults tested a HoloLens&nbsp;2 app for eye-gaze communication and smart-home control; 10 completed, and 2 were excluded because calibration failed. The median SUS score was only 50. Users rated the holograms easy to see (4.5/5) but gaze selection hard (2.7/5), and reported eye strain, overheating and cognitive load.</p>
+    <p><em>Why it matters:</em> it is a frank measure of HoloLens&nbsp;2 ergonomics in longer sessions, relevant to any MR follower interface.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43138108/" target="_blank" rel="noopener">The Soft Turn in Haptic Stimulation</a></h3>
+    <p class="meta">Daunizeau T, Shea H &middot; IEEE Trans Haptics, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.1109/TOH.2026.3760667" target="_blank" rel="noopener">doi</a></p>
+    <p>This position letter argues that haptics should move to soft electrostatic actuators and pay more attention to the medium that couples them to the skin, drawing on two decades of high-voltage transducer work. It contains no data. In the same issue, <a href="https://pubmed.ncbi.nlm.nih.gov/43138107/" target="_blank" rel="noopener">Sobue, Mizoguchi &amp; Kajimoto</a> show that fingertip contact moves toward the tip for small spheres and toward the pad for large ones.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43131297/" target="_blank" rel="noopener">A remote operations center framework for heterogeneous robotic zooplankton sampling: System design and field case study</a></h3>
+    <p class="meta">Barstein K, Rogge R, Olaisen A, et al. (NTNU) &middot; PLoS One, 3 Dec 2026 &middot; <a href="https://doi.org/10.1371/journal.pone.0364002" target="_blank" rel="noopener">doi</a></p>
+    <p>A shore-based operations centre about 100&nbsp;km away ran one AUV, two autonomous surface vehicles and a support vessel in a 2024 field campaign in Norway. The paper describes a layered communication design, edge-processed data products, and an accounting of cost and emissions.</p>
+    <p><em>Why it matters:</em> it is a worked example of a remote operations centre for supervising several robots, a model that remote-ultrasound hubs may follow.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43138292/" target="_blank" rel="noopener">Focused ultrasound-driven fiber robot for endoluminal intervention and targeted therapy</a></h3>
+    <p class="meta">Chen Z, Wang W, Tian M, Luo Y, Chen K, et al. (Shanghai Jiao Tong University) &middot; Sci Adv 12(49), 4 Dec 2026 &middot; <a href="https://doi.org/10.1126/sciadv.aeh4545" target="_blank" rel="noopener">doi</a></p>
+    <p>A single focused-ultrasound source steers a submillimetre fibre robot, deflecting it by up to 71.5&deg; with a force of 1.41&nbsp;mN. Above a threshold driving voltage, the acoustic field also triggers release of the robot's cargo. The authors validated it in phantoms and ex vivo organs.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04991" target="_blank" rel="noopener">SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding</a></h3>
+    <p class="meta">Yasamin Medghalchi, Ali Balapour, Mohammad Asadi, Moein Heidari, et al. &middot; arXiv, submitted 3 Dec 2026</p>
+    <p>The benchmark has 33,577 images from 22 public datasets and 140,552 measurement questions, and it tests 15 vision-language models. Spatial guidance cut one model's geometry error from 23.0% to 4.5%. The authors note that models often give default numbers driven by the prompt.</p>
+    <p><em>Why it matters:</em> it is a caution against trusting VLM measurements in autonomous or AI-assisted scanning.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04843" target="_blank" rel="noopener">EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation</a></h3>
+    <p class="meta">Yuyan Ge, Kaleab A. Kinfu, Benjamin D. Haeffele, Mateo Sarmiento Bustamante, et al. &middot; arXiv, submitted 3 Dec 2026</p>
+    <p>EchoRG predicts 604 echocardiography findings and generates reports conditioned on them. On 10,351 in-house studies it had the best AUROC on 23 of 24 shared findings. Its mean AUROC over 170 findings was 0.85, against 0.60 or lower for general VLMs.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.05649" target="_blank" rel="noopener">ICE: One Input Corrector for Many Frozen Models Across Unseen Domains</a></h3>
+    <p class="meta">Xintao Pang, Wei Li, Sihan Huang, Ting Qiu, et al. &middot; arXiv, submitted 3 Dec 2026</p>
+    <p>A single learned input corrector adapts images from new domains to frozen segmentation models. On cardiac, breast and thyroid ultrasound it raised Dice in 102 of 104 external model&ndash;dataset combinations, by 5.79 to 20.34 points on average.</p>
+    <p><em>Why it matters:</em> it could carry segmentation models over to new probes or handheld devices without retraining them.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.04794" target="_blank" rel="noopener">Observability-Aware Surface-Driven Liver Navigation: Calibrated Per-Target Certificates and Sensing Decisions</a></h3>
+    <p class="meta">Bowen Xiang, Haoran Zhang &middot; arXiv, submitted 3 Dec 2026</p>
+    <p>The method attaches a calibrated error certificate to each target in surface-driven liver navigation. In phantoms, 95% coverage was 0.954, and only 1.3% of targets certified at 5&nbsp;mm exceeded 5&nbsp;mm, against 7.3% of all targets. The authors openly report that their pre-registered in vivo test failed.</p>
+  </div>
+
+  <h2 id="remote">Remote health &amp; communications</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43137636/" target="_blank" rel="noopener">Countering the Electromagnetic Warfare Threat: Measuring Electromagnetic Signatures of Handheld and Portable Ultrasound Systems Used in Forward Operating Environments</a></h3>
+    <p class="meta">Alexandri M, Nikes J, Benge S, et al. (Carl R. Darnall Army Medical Center) &middot; J Spec Oper Med, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.55460/J.Spec.Oper.Med.2026.SUEM-FRTC" target="_blank" rel="noopener">doi</a></p>
+    <p>On a field range, a spectrum analyser measured the emissions of six handheld and portable ultrasound systems and found them uniformly insignificant. The authors conclude that use is probably undetectable when the probe is paired with a display that does not transmit. The abstract gives no figures.</p>
+    <p><em>Why it matters:</em> it is a new requirement for wireless tele-ultrasound in military settings, where the radio link itself can give away the user's position.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43138808/" target="_blank" rel="noopener">Exploratory analysis of biomarker-defined groups and hyperspectral imaging in critical illness using the observational HySpec-ICU dataset</a></h3>
+    <p class="meta">H&ouml;lzer HT, Niehaus B, Bender CJ, et al. (Heidelberg University) &middot; J Crit Care, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.1016/j.jcrc.2026.155835" target="_blank" rel="noopener">doi</a></p>
+    <p>The authors split 428 ICU patients into inflammatory subgroups. The hyperinflammatory-like group had 32.4% mortality, against 13.6% and 9.2% in the other groups. Skin hyperspectral signatures differed only marginally between the groups (HSIC 0.001, P&nbsp;=&nbsp;0.037).</p>
+    <p><em>Why it matters:</em> this is a large clinical HSI dataset with mostly negative findings, a useful realism check on what HSI can detect.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>It was a quiet day. The FDA workshop on robots with autonomous or remote-teleoperation capabilities (2&ndash;3 Dec) has ended, but I found no summary or coverage after the event; the <a href="https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation" target="_blank" rel="noopener">event page</a> remains the place to watch (reported previously). Searches for Butterfly, Clarius, Exo, Philips, Mendaera and the telesurgery companies turned up nothing from the past week. Searches of LinkedIn and X returned only profile pages and older posts, with nothing I could verify from this week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records without abstracts. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1080/18824889.2026.2773209" target="_blank" rel="noopener">Intuitive teleoperation of pouring work using haptic interface with force feedback</a> (Fumiya Kato, Satoshi Miura; SICE JCMSI, record created 4 Dec). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.21203/rs.3.rs-11680217/v1" target="_blank" rel="noopener">Haptic Feedback Promotes Focal Sensorimotor Engagement During VR-Based Finger Motor Imagery Training: An EEG Study</a> (Hong, Alsuradi, Melcher, Eid; Research Square preprint). Seen only in the Crossref abstract: 44 participants, with greater mu/alpha lateralisation in the haptic group.</li>
+    <li><a href="https://doi.org/10.1002/uog.70377" target="_blank" rel="noopener">Federated learning in fetal ultrasound: achieving collaborative and privacy-preserving artificial intelligence</a> (Papageorghiou, Noble; Ultrasound Obstet Gynecol). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/icdl67399.2026.11817039" target="_blank" rel="noopener">iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation</a> (Rojas, Araya; IEEE ICDL 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/metroxraine70721.2026.11808101" target="_blank" rel="noopener">A Design-Driven Approach to Haptic Language in Extended Reality Training Environments</a> (Pucci, Zannoni; IEEE MetroXRAINE 2026). No abstract in the record.</li>
+    <li><a href="https://doi.org/10.1109/siitme71923.2026.11811373" target="_blank" rel="noopener">A Comparative Latency Model for 2G/3G/4G/5G Mobile Networks Using Realistic Physical Parameters</a> (Chita, et al.; IEEE SIITME 2026). No abstract in the record.</li>
+  </ul>
+</main>
+</body>
+</html>
