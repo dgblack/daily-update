@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-06</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-06</h1>
+  <p class="sub">It was a quiet Sunday. The top items are MedTech Dive's account of what was said at the FDA workshop on autonomous and teleoperated robots, a haptic interface from Hongliang Ren's group that senses tissue stiffness at the probe and renders it to the operator, a Kuwaiti comparison of patient satisfaction with telesurgery and local robotic surgery, and the results of the aMEM elastography-reconstruction challenge. Sources: arXiv API searches (all relevant 3 Dec submissions were already reported, and nothing newer has been announced), PubMed (two queries for 4&ndash;6 Dec, abstracts read through E-utilities), Crossref (six queries), and web searches for news, companies, social posts and deadlines. Google Scholar again redirected to a Google interstitial.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#remote">Remote health</a><a href="#cv">Imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/" target="_blank" rel="noopener">FDA must keep pace with &lsquo;revolutionary&rsquo; robotic tech, CDRH director says</a></h3>
+    <p class="meta">Susan Kelly &middot; MedTech Dive, 3 Dec 2026</p>
+    <p>This is the first report I have found from the FDA workshop on robots with autonomous or remote-teleoperation capabilities, held 2&ndash;3 Dec. CDRH director Michelle Tarver said these technologies could bring surgical expertise to rural communities, and she cited Vipul Patel's investigational remote prostatectomy from 35 miles away in October. She also said the devices depend on infrastructure, cybersecurity, credentialing, liability and reimbursement, all of which lie beyond the FDA's authority. Heather Agler defined autonomy and teleoperation, and Berkman Sahiner noted that several autonomous systems, such as CyberKnife, already have marketing authorisation. Marco Pavone (Nvidia) and Michael Yip (Cedars-Sinai) also spoke.</p>
+    <p><em>Why it matters:</em> it shows the regulator framing the issue before the 5 Jan comment deadline. The point that the barriers lie outside the FDA applies equally to tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/smb2.70082" target="_blank" rel="noopener">Piezo-Electro-Magnetic Interface With Tunable Stiffness for Bidirectional Haptic Interaction</a></h3>
+    <p class="meta">Kangzhe Sun, Wenchao Yue, Yongzun Yang, Hongliang Ren &middot; SmartBot (Wiley), Crossref record created 5 Dec 2026</p>
+    <p>On the probe side, a piezo-electro-magnetic interface senses tissue stiffness; on the operator side, it renders that stiffness as force. The authors tested it on tissue phantoms, on ex vivo porcine liver containing an inclusion, and in a robotic scan of 100 points. The rendering hardware responded in under 5&nbsp;ms. The Wiley page blocked automated access (403), so this summary comes from the abstract in the Crossref record.</p>
+    <p><em>Why it matters:</em> it is a compact way to convey stiffness, as in remote palpation, which could complement elastography-based haptic rendering in tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43134739/" target="_blank" rel="noopener">Patient satisfaction and acceptance in robotic telesurgery versus local robotic surgery: A comparative study</a></h3>
+    <p class="meta">Aldousari S, Buabbas AJ, Almarzouq A, Al-Sultan AT, Almazeedi A, et al. (Sabah Al-Ahmad Urology Center, Kuwait) &middot; Ther Adv Urol 18, 2026 &middot; <a href="https://doi.org/10.1177/17562872261497967" target="_blank" rel="noopener">doi</a></p>
+    <p>The study compared 41 local robotic urology cases with 10 telesurgery cases. Satisfaction was high in both groups and did not differ significantly. The authors caution that the telesurgery sample is small.</p>
+    <p><em>Why it matters:</em> evidence on patient acceptance of remote robotic care is scarce, and this is early data that remote-procedure proposals can cite.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43135881/" target="_blank" rel="noopener">The Algorithms for Mapping Elastic Modulus (aMEM) Challenge</a></h3>
+    <p class="meta">Civale J, Meyer T, Bamber JC, Palmeri M, Urban MW, et al. (Institute of Cancer Research, London) &middot; IEEE Open J Ultrason Ferroelectr Freq Control 6:213&ndash;225, 2026 &middot; <a href="https://doi.org/10.1109/ojuffc.2026.3724826" target="_blank" rel="noopener">doi</a></p>
+    <p>Sixteen research groups submitted algorithms that reconstruct elastic modulus maps from shared ultrasound elastography data. Performance varied widely across the metrics, and no single method clearly won; some of the strongest entries used deep learning. The paper was published online in August and indexed in PubMed this week.</p>
+    <p><em>Why it matters:</em> it is a common benchmark for comparing your own modulus reconstruction from shear-wave or micro-ultrasound elastography.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43135834/" target="_blank" rel="noopener">Augmented reality telementoring for procedural skills in remote medical education (pilot)</a></h3>
+    <p class="meta">Cole R, Bibbens S, Shen C, Givens M, Rudinsky SL, et al. (Uniformed Services University) &middot; Can Med Educ J 17(5):56&ndash;61, Nov 2026 &middot; <a href="https://doi.org/10.36834/cmej.82108" target="_blank" rel="noopener">doi</a></p>
+    <p>In this pilot, AR telementoring worked for teaching escharotomy. It struggled with image-dependent tasks, such as ultrasound-guided central venous access.</p>
+    <p><em>Why it matters:</em> it independently confirms that a remote expert who can see only the scene, not the ultrasound image, is not enough. The image has to be streamed alongside the scene.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.21203/rs.3.rs-11389506/v1" target="_blank" rel="noopener">Development and preliminary evaluation of a multi-user mixed reality &ldquo;Virtual seminar &ndash; anatomy and orthopaedics&rdquo; for on-site and remote teaching</a></h3>
+    <p class="meta">Esther C. Maier, Myat Su Yin, Veysel &Ouml;demis, Ricarda Stauss, et al. &middot; Research Square preprint, Crossref record created 4 Dec 2026</p>
+    <p>Eight medical students in Thailand and Germany took part in a shared multi-user MR seminar. Focus groups rated it positively, but technical problems wasted learning time, and the authors call for simple onboarding. This summary is from the abstract only.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43141594/" target="_blank" rel="noopener">AI as a Second Reader for Focused Point-of-Care Ultrasound in the Emergency Department: A Scoping Review</a></h3>
+    <p class="meta">Bakhshi M, Aghajani S, Majidi A (Shahid Beheshti University) &middot; Arch Acad Emerg Med 14(1):e60, 2026 &middot; <a href="https://doi.org/10.22037/aaem.v14i1.3030" target="_blank" rel="noopener">doi</a></p>
+    <p>The review screened 1,884 records and included 44 studies, of which 38.6% concerned lung ultrasound. Most systems were at technology readiness level 4&ndash;5 (56.8%), and 18 (40.9%) had been tested as prototypes in live clinical workflows.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/jcu.70496" target="_blank" rel="noopener">Fetal Gallbladder Volume and Measurement Reliability Assessed by Virtual Organ Computer-Aided Analysis in Normal Pregnancies</a></h3>
+    <p class="meta">Kasapoglu, Sezik, Ozcan &middot; J Clin Ultrasound, Crossref record created 4 Dec 2026</p>
+    <p>The study measured fetal gallbladder volume with 3D ultrasound and VOCAL in 92 pregnancies. Interobserver ICCs ranged from 0.81 to 0.94, yet the limits of agreement between the experienced and novice observers were about &plusmn;100% of the mean volume. The authors call the measurements reliable but not interchangeable between observers.</p>
+    <p><em>Why it matters:</em> it shows that a high ICC can hide large operator-dependent volume error in 3D ultrasound, which bears on how reconstruction accuracy is reported.</p>
+  </div>
+
+  <h2 id="remote">Remote health &amp; medical robotics</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43138091/" target="_blank" rel="noopener">Shape-sensing robotic-assisted bronchoscopy for lymph node sampling &ndash; the RABBIT study</a></h3>
+    <p class="meta">Brock JM, Oeruem M, Keppler U, Khandanpour B, Herth F &middot; Respiration, epub 4 Dec 2026 &middot; <a href="https://doi.org/10.1159/res/aepag036" target="_blank" rel="noopener">doi</a></p>
+    <p>The study covered 33 nodes in 16 patients. Planning and navigation succeeded every time, but technical success was only 33% and samples were adequate in just 15%. The authors conclude that the approach is not feasible for routine sampling of nodes next to the main bronchi.</p>
+    <p><em>Why it matters:</em> it is a negative result in which accurate navigation did not lead to successful sampling.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43139747/" target="_blank" rel="noopener">Hyperspectral imaging reveals stage-dependent perfusion changes of the liver remnant in ALPPS</a></h3>
+    <p class="meta">Geisler AA, Karitnig R, Stoyanov T, El-Mahrouk M, Hau HM, et al. (Medical University of Graz) &middot; HPB (Oxford), epub 24 Nov 2026 &middot; <a href="https://doi.org/10.1016/j.hpb.2026.11.005" target="_blank" rel="noopener">doi</a></p>
+    <p>Intraoperative hyperspectral imaging was used in 17 patients undergoing staged hepatectomy. The future liver remnant grew from 27.3% to 38.3%. The HSI near-infrared perfusion index after the liver split correlated with this growth (&rho;&nbsp;=&nbsp;0.65).</p>
+    <p><em>Why it matters:</em> HSI parameters predicted a surgical outcome in a small series, which is a model for validating HSI in neurosurgery.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <div class="card">
+    <h3><a href="https://spectrum.ieee.org/telesurgery-stroke" target="_blank" rel="noopener">Can Robots Bring Stroke Surgery to Remote Hospitals?</a></h3>
+    <p class="meta">Max G. Levy &middot; IEEE Spectrum, 16 Nov 2026 (not caught at the time)</p>
+    <p>The article profiles Remedy Robotics' N1 steerable-catheter robot for remote thrombectomy. In first-in-human tests in Toronto, Vitor Mendes Pereira treated ten patients, and the procedures took nearly half the standard time. Remedy has raised $62M and plans remote cases in Australia or within the University of California system near the end of 2027. The article also covers XCath, SS Innovations and Intuitive.</p>
+  </div>
+  <p>I found no new announcements this week from Butterfly, Clarius, Exo, Philips, GE HealthCare or the telesurgery companies. Searches of LinkedIn and X returned only profile pages and older posts, with nothing I could verify from this week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>Later:</strong> the <a href="https://www.ieee-ras.org/publications/toh/special-issues/special-issue-on-the-sense-of-touch-in-contact-rich-dexterous-robot-manipulation/" target="_blank" rel="noopener">IEEE ToH special issue on touch in contact-rich dexterous manipulation</a> has a deadline of 15 Mar 2027, according to the search snippet; I have not opened the page.</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records without abstracts. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1245/s10434-026-21025-0" target="_blank" rel="noopener">ASO Author Reflections: From Preoperative Imaging to Intraoperative Visualization&mdash;Advancing Augmented Reality in Lymph Node Surgery</a> (Israeli, Zippel, Mor; Ann Surg Oncol, 5 Dec). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.1016/j.imu.2026.101847" target="_blank" rel="noopener">Hyperspectral imaging in medicine: From technology to clinical translation&mdash;A structured narrative review</a> (Merzouqi, Agouzal; Informatics in Medicine Unlocked). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.64898/2026.12.05.26369620" target="_blank" rel="noopener">A Sensor-Based Haptic Feedback System for Real-Time Monitoring of Cervical Posture During Ophthalmic Exams</a> (Park, Erukulla, Maidana; preprint). I saw only the Crossref abstract, which reports vibrotactile alerts with a 10.4&nbsp;ms latency.</li>
+    <li><a href="https://www.ieee-ras.org/publications/toh/special-issues/special-issue-on-the-sense-of-touch-in-contact-rich-dexterous-robot-manipulation/" target="_blank" rel="noopener">ToH special issue call</a> (search result only; I have not opened the page).</li>
+  </ul>
+</main>
+</body>
+</html>
