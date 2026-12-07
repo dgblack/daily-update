@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-07</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-07</h1>
+  <p class="sub">A quiet weekend, so this report is short. The items worth reading are three elastography papers: a large breast study finding that multidirectional 3D shear-wave elastography adds nothing over 2D, a prostate study comparing PI-RADS, TRUS and 2D-SWE against biopsy, and a prostate ultrasound radiomics model combining TRUS, SWE and CEUS. Sources: arXiv API (the only new teleoperation paper since 3 Dec was already reported), PubMed (two E-utilities queries for 5&ndash;7 Dec), Crossref (seven queries), and web searches for news, companies, social posts and deadlines. Google Scholar was not used, since it has redirected to a Google interstitial on recent runs.</p>
+  <nav><a href="#top">Top picks</a><a href="#us">Ultrasound</a><a href="#remote">Remote health</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43146068/" target="_blank" rel="noopener">Multidirectional three-dimensional shear-wave elastography expansion phenotype in breast masses: association with malignancy and limited incremental predictive value</a></h3>
+    <p class="meta">Sun FY, Liu L, Zhao T, Cao XQ, Lv WP (Central Hospital of Dalian University of Technology) &middot; Quant Imaging Med Surg 16(12):939, Dec 2026 &middot; <a href="https://doi.org/10.21037/qims-2026-1849" target="_blank" rel="noopener">doi</a></p>
+    <p>The study covered 978 lesions in 805 patients, 349 of them malignant. A stiffness "expansion" pattern seen across 3D SWE planes appeared in 31.2% of malignant and 13.4% of benign lesions (adjusted OR 3.31). However, in a later patient-disjoint subset it added essentially nothing to prediction (paired AUC change 0.0005). The authors conclude there is no clear gain over 2D SWE.</p>
+    <p><em>Why it matters:</em> it is a large, sober negative result on volumetric SWE, and a useful reference when arguing what 3D elastography has to show to justify the extra cost.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43144885/" target="_blank" rel="noopener">Evaluation of the Concordance Between Multiparametric Prostate MRI PI-RADS 4&ndash;5 Lesions, Transrectal Ultrasonography, 2-Dimensional Shear Wave Elastography, and Biopsy Findings</a></h3>
+    <p class="meta">T&uuml;rk B, Yavuzsan AH, D&uuml;ndar G, Tantekin &Ouml;O, Mahmuto&#287;lu &Ouml; (&#350;i&#351;li Hamidiye Etfal Training and Research Hospital, Istanbul) &middot; J Ultrasound Med, epub 6 Dec 2026 &middot; <a href="https://doi.org/10.1002/jum.70586" target="_blank" rel="noopener">doi</a></p>
+    <p>This prospective study enrolled 69 patients with 76 PI-RADS 4&ndash;5 lesions. Prostate cancer was found in 52 patients (75.4%) and clinically significant cancer in 49 (71.0%). Every PI-RADS 5 lesion was malignant, compared with 55.0% of PI-RADS 4 lesions. The abstract excerpt I obtained did not include the TRUS and 2D-SWE concordance figures, so check the paper for those.</p>
+    <p><em>Why it matters:</em> it adds prospective data on prostate SWE against MRI and biopsy, which is the comparison any micro-ultrasound elastography work has to make.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43146204/" target="_blank" rel="noopener">Differential diagnosis of benign and malignant prostate lesions: a Shapley-interpretable radiomics model based on multiparametric ultrasound and clinical data</a></h3>
+    <p class="meta">Dong XY, Chang HN, Piao ZY, Ma R, Wang SY (Second Affiliated Hospital of Harbin Medical University) &middot; Quant Imaging Med Surg 16(12):942, Dec 2026 &middot; <a href="https://doi.org/10.21037/qims-2026-0657" target="_blank" rel="noopener">doi</a></p>
+    <p>This retrospective study included 459 biopsy-proven patients imaged with TRUS, SWE and CEUS. A combined radiomics and clinical model reached an AUC of 0.990 in training and 0.922 in validation. The radiomics-only model reached 0.969 in training and 0.883 in validation.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43145743/" target="_blank" rel="noopener">Novel 3D-Printed Water Bath to Facilitate Point-of-Care Ultrasound Evaluation of Distal Forearm Injuries in the Pediatric Emergency Department</a></h3>
+    <p class="meta">Plaut I, Correia T, Wojtas S, Ramseth E, Snelling PJ (UMass Chan Medical School) &middot; Pediatr Emerg Care, epub 7 Dec 2026 &middot; <a href="https://doi.org/10.1097/PEC.0000000000003761" target="_blank" rel="noopener">doi</a></p>
+    <p>A prospective feasibility case series in which a custom 3D-printed water bath held children's injured forearms so clinicians could acquire POCUS images. By clinician observation it was well tolerated. The abstract gives no numbers.</p>
+    <p><em>Why it matters:</em> it is a cheap fixture that makes scanning painful anatomy easier, which may be relevant to remote or robotic scanning setups.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43141688/" target="_blank" rel="noopener">Diagnostic accuracy of shear wave and strain elastography in differentiating benign and malignant thyroid nodules</a></h3>
+    <p class="meta">Mushtaq K, Khan SA, Farooqui WA, Naz N (Dow University of Health Sciences, Karachi) &middot; Pak J Med Sci 42(11):3033&ndash;3040, Nov 2026 &middot; <a href="https://doi.org/10.12669/pjms.42.11.13231" target="_blank" rel="noopener">doi</a></p>
+    <p>Among 361 nodules, 66 of them malignant, SWE with a 36.0&nbsp;kPa cutoff had 89.1% accuracy. Two strain-ratio measures did slightly better: 90.8% for one and 92.7% for the other, which also had 95.5% specificity.</p>
+  </div>
+
+  <h2 id="remote">Remote health &amp; medical robotics</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43142812/" target="_blank" rel="noopener">Instruments used in intracranial neurosurgery &ndash; Narrative review</a></h3>
+    <p class="meta">Bradley A, Sheen Kweh BT, Silva R, Ramakonar H (University of Galway) &middot; J Clin Neurosci 156:112409, Dec 2026 &middot; <a href="https://doi.org/10.1016/j.jocn.2026.112409" target="_blank" rel="noopener">doi</a></p>
+    <p>A narrative review of neurosurgical instruments. It says robotic platforms remain costly and lack haptic feedback, and that no current system combines flexibility, real-time adaptability and ergonomic control. It gives no quantitative results.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches turned up no company announcements or news from 4&ndash;7 Dec on telesurgery, robotic ultrasound or handheld ultrasound (Butterfly, Clarius, Exo, GE HealthCare, Philips and others). A search result for Apricity Robotics' $16.1M Series A for a robotic ultrasound assistant appeared, but the article blocked access, so it is listed under Other Links. Searches of LinkedIn and X returned only profile pages, with no posts from this week that I could verify.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027 (reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>IEEE VR 2027 (Melbourne, 27 Feb&ndash;3 Mar):</strong> the <a href="https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003316.html" target="_blank" rel="noopener">call for papers</a>, as shown in the search snippet, lists 31 Dec as the date for revised submissions from the first round and 12 Jan for camera-ready. This applies only if you have a paper in review; I have not opened the page.</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as search results or as metadata records without abstracts. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://www.mobihealthnews.com/news/exclusive-apricity-raises-161m-ultrasound-robotics" target="_blank" rel="noopener">Exclusive: Apricity raises $16.1M for ultrasound robotics</a> (MobiHealthNews). I could not open it (403), and the date is unclear; the search snippet suggests November 2026.</li>
+    <li><a href="https://doi.org/10.1007/s11701-026-04296-3" target="_blank" rel="noopener">Onsite support and rescue during telementoring and teleproctoring in live robotic surgery</a> (Drobot, Brzoszczyk, Prata, Jarzemski et al.; J Robot Surg, Crossref record created 7 Dec). I could not open it (Springer login redirect), and the record has no abstract.</li>
+    <li><a href="https://doi.org/10.1007/s11701-026-04309-1" target="_blank" rel="noopener">Safety-related recalls and field corrective actions for surgical robotic systems: a cross-platform regulatory analysis</a> (Wang, Ruan; J Robot Surg, 7 Dec). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.1007/s11701-026-04315-3" target="_blank" rel="noopener">Implementation and outcomes of a dual-console tutoring model for progressive autonomy in robotic liver surgery</a> (Conci, Alaimo, Catalano, Campagnaro et al.; J Robot Surg, 7 Dec). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.1016/j.pec.2026.110434" target="_blank" rel="noopener">Augmented reality-assisted informed consent in vascular surgery: a randomised controlled trial</a> (Bonietzki, Suwelack, Horr et al.; Patient Educ Couns, 5 Dec). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.21125/iceri.2026.0873" target="_blank" rel="noopener">Preparing surgical educators for telesurgery: training, trust and technology adoption</a> (Calgaro, Vlachopoulos; ICERI 2026 Proceedings, 7 Dec). There is no abstract in the record.</li>
+    <li><a href="https://doi.org/10.1007/s11701-026-04331-3" target="_blank" rel="noopener">Post-market safety of cardiovascular interventional robotic systems: multinational regulatory databases, 2000&ndash;2026</a> (Ni, Zhao, Xin; J Robot Surg, 7 Dec). There is no abstract in the record.</li>
+  </ul>
+</main>
+</body>
+</html>
