@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-08</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-08</h1>
+  <p class="sub">Today's top items are a randomized head-to-head of two AI guidance systems for novice handheld cardiac ultrasound (Philips Lumify with UltraSight versus GE Vscan Air with Caption), a dVRK study showing that arm and grasp kinematics separate experts from novices better than tool-tip metrics, and a force-transferring tactile glove for dexterous teleoperation. Sources: the arXiv API (4&ndash;7 Dec), PubMed E-utilities (7&ndash;8 Dec), Crossref (three of five queries; two were rate-limited), and web searches for news, companies, social posts and deadlines. Google Scholar redirected to a Google interstitial again, so it was not used.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#remote">Remote health</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43148624/" target="_blank" rel="noopener">Novice Users of Handheld Cardiac Ultrasound: Comparative Performance of Two Artificial Intelligence Guidance Systems</a></h3>
+    <p class="meta">Killalea MM, Gulati MA, Kovac J, Kane CJ, Tsaban G, et al. (18 authors; Mayo Clinic, Rochester) &middot; J Am Soc Echocardiogr, epub 7 Dec 2026 &middot; <a href="https://doi.org/10.1016/j.echo.2026.11.023" target="_blank" rel="noopener">doi</a></p>
+    <p>In a randomized crossover study, novices scanned 128 adults with two AI-guided handheld systems: Philips Lumify with UltraSight (System A) and GE Vscan Air with Caption Health (System B). Mean scan time was 3.1 &plusmn; 1.6 min with A and 3.6 &plusmn; 1.6 min with B (p=.01). For detecting LVEF below 50%, the AI algorithm's sensitivity was 90.9% with A and 50.0% with B, and its specificity was 91.5% and 83.0%.</p>
+    <p><em>Why it matters:</em> it is a rare direct comparison of commercial novice-guidance products, and a benchmark that human or robotic tele-ultrasound guidance will be measured against. (Taken from the PubMed E-utilities record; the PubMed web page itself would not load for the fetcher.)</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.08337" target="_blank" rel="noopener">Beyond the Tool Tip: Arm and Grasp Kinematics Distinguish Surgical Teleoperation Experts from Novices</a></h3>
+    <p class="meta">Gale MK, Shobayashi S, Satpathy S, Davidor N, Nisky I, Okamura AM &middot; arXiv cs.HC, 4 Dec 2026</p>
+    <p>27 novices and 9 experts performed a non-medical cylinder-on-peg transfer task on the da Vinci Research Kit while their upper-limb motion was tracked. Experts were faster and made fewer mistakes, but tool-tip path length and smoothness did not separate the groups. Instead, experts showed higher shoulder peak velocity and acceleration, a smaller wrist range of motion, and different jaw (grasp) patterns.</p>
+    <p><em>Why it matters:</em> it argues for measuring the operator's whole arm, not just the end effector, which also applies when assessing skill in human teleoperation or tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.10136" target="_blank" rel="noopener">DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove</a></h3>
+    <p class="meta">Lee J, Park S, Hwang D &middot; arXiv cs.RO, 7 Dec 2026</p>
+    <p>A wearable tactile glove whose 16-DoF joint structure matches the robot hand transfers contact force directly, with no retargeting, and the demonstrations train a vision-free Diffusion Policy. On a light-bulb screwing task the best configuration reached 100% completion, with 36.8% less completion time and 16.7% less energy than position-only isomorphic control.</p>
+    <p><em>Why it matters:</em> a kinematically matched, force-aware input device is a concrete design point for bilateral haptic teleoperation interfaces.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.11025" target="_blank" rel="noopener">SPARE: Learning Safety-Aware Shared Control of Quadrotors</a></h3>
+    <p class="meta">Wang H, Tang Z, Li C, Dong Y, et al. (10 authors) &middot; arXiv cs.RO, 7 Dec 2026</p>
+    <p>Residual reinforcement learning adds a learned velocity correction to a pilot's command, using LiDAR and proprioception. Over 600 simulated trials it reached 88.0% success (68.3% without its guard), against 65.7% for PPO, 58.8% for a guarded control-barrier-function filter and 41.8% for local MPC. It also transferred to a physical quadrotor.</p>
+    <p><em>Why it matters:</em> learned residual shared control as an alternative to CBF safety filters could carry over to probe-holding robots under remote control.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1038/s41598-026-83126-w" target="_blank" rel="noopener">Using motion primitives to understand errors in teleoperation</a></h3>
+    <p class="meta">Piercy T, Herrmann G, Cangelosi A, Zoulias I &middot; Scientific Reports, Crossref record created 8 Dec 2026</p>
+    <p>The study analyses operator errors on the MASCOT teleoperated manipulator at the Joint European Torus, breaking tasks into straight and turning motion primitives. Turning increased errors per metre by 367%. This summary comes from the Crossref abstract; the Nature page redirected to a login.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.08583" target="_blank" rel="noopener">Who Moved the Robot? Humanoid Datasets Remember Their Operators</a></h3>
+    <p class="meta">Afnan S, Jain U, Farrukh H &middot; arXiv cs.RO, 5 Dec 2026</p>
+    <p>Operator movement signatures survive retargeting from human to humanoid. On BONES-SEED (522 operators, 142K sequences), retargeted Unitree G1 trajectories allowed 97.2% top-1 operator re-identification and 96.0% gender classification, and gender classification still reached 83.4% on unseen operators.</p>
+    <p><em>Why it matters:</em> it is a privacy caveat for logging or sharing teleoperation and motion data, clinical data included.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.07380" target="_blank" rel="noopener">Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects</a></h3>
+    <p class="meta">Jingu A &middot; arXiv cs.HC (dissertation), 4 Dec 2026</p>
+    <p>This thesis covers capturing object compliance with lightweight wearable sensing, generating vibrotactile feedback, and rendering electrotactile cues, to give scene-wide haptics in XR. The abstract reports user studies but no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.10668" target="_blank" rel="noopener">The more the better? Multisensory redundant mappings to convey information in abstract visualizations</a></h3>
+    <p class="meta">Rey A, Bellucci A, D&iacute;az P, Aedo I &middot; arXiv cs.HC, 7 Dec 2026</p>
+    <p>In a within-subjects VR study (n=52), data in a 3D point cloud was encoded redundantly in visual, auditory and vibrotactile channels. Redundancy helped when the visual channel was compromised, and user experience varied across participants.</p>
+  </div>
+
+  <h2 id="remote">Remote health &amp; medical robotics</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43149879/" target="_blank" rel="noopener">Robotic surgery in reoperative and salvage urology: a cross-procedural narrative review of treatment-altered surgical fields</a></h3>
+    <p class="meta">Qiao Y, Zhang T (Baoji Traditional Chinese Medicine Hospital) &middot; J Robot Surg 21(1):36, epub 8 Dec 2026 &middot; <a href="https://doi.org/10.1007/s11701-026-04221-8" target="_blank" rel="noopener">doi</a></p>
+    <p>A narrative review of robotic reoperative and salvage urologic surgery. It frames the robot as an interface for fluorescence imaging, intraoperative ultrasound, force sensing, AR and AI. There are no quantitative results.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.07222" target="_blank" rel="noopener">STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning</a></h3>
+    <p class="meta">Xu Y, Xu Z, Zheng S, Feng C, et al. (8 authors) &middot; arXiv cs.RO, 4 Dec 2026</p>
+    <p>An offline pipeline anchors egocentric hand reconstruction to stereo scale and position. It reduces absolute MPJPE by 43.8% on average over the best baseline across HOT3D, UmeTrack and SHOW3D. Policies trained on its output reached 2.7 times the success of two monocular baselines on three real-robot tasks.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.08903" target="_blank" rel="noopener">What Matters in sEMG-to-Pose Decoding? An empirical Study via a Human-governed Recursive Self-Improvement Harness</a></h3>
+    <p class="meta">Wang Z, Zhang Y, Liu X, Han Y &middot; arXiv cs.CV, 5 Dec 2026</p>
+    <p>The authors ran 2,278 controlled experiments (about 6,000 GPU-hours) on decoding 3D hand pose from wrist sEMG for robotics and mixed reality. A 12-network ensemble reached 9.10&deg; pooled validation MAE and 14.42&deg; subject-averaged MAE on the sealed test set.</p>
+    <p><em>Why it matters:</em> wrist EMG is a possible camera-free hand-tracking input for MR teleoperation.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches found no company announcements or news dated 5&ndash;8 Dec on robotic or tele-ultrasound, telesurgery or handheld ultrasound (Butterfly, Clarius, Exo, Philips, GE HealthCare and others); the most recent items they returned had already been reported. LinkedIn and X searches returned only profile pages, with no dated posts from this week that I could verify.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and revised first-round submissions for IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the submission deadline for the cross-journal Springer Nature collection <a href="https://communities.springernature.com/posts/call-for-papers-medical-ultrasound-emerging-techniques-and-applications" target="_blank" rel="noopener">Medical Ultrasound: Emerging Techniques and Applications</a>. Participating journals include Communications Engineering, Nature Biomedical Engineering, Nature Communications, Communications Medicine and Scientific Reports.</li>
+    <li><strong>15 Feb 2027 (just beyond the six-week window):</strong> the deadline for the Sensors special issue <a href="https://www.mdpi.com/journal/sensors/special_issues/385M9GASB6" target="_blank" rel="noopener">Design, Sensing, Learning, and Control for Medical Robotics</a>.</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as metadata records or search results. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1109/lra.2026.3761311" target="_blank" rel="noopener">What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation</a> (Dincer, Zaremski, Nick, Wucher; IEEE RA-L, Crossref 7 Dec). I could not open it (IEEE Xplore returned an empty page), and the record has no abstract.</li>
+    <li><a href="https://doi.org/10.1109/lra.2026.3761579" target="_blank" rel="noopener">Imitation Learning-Based Autonomous Robotic Ultrasound Navigation with Cross-Section Reasoning Ability</a> (Wang, Ferrigno, De Momi, Fu; IEEE RA-L, Crossref 7 Dec). I could not open it (IEEE Xplore returned an empty page), and the record has no abstract.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/43148829/" target="_blank" rel="noopener">Ultrasound Elastography for Lymph-Node Assessment in Esophageal Cancer: A Size-Morphology-Stiffness Framework&hellip;</a> (Tan, Chang, Shi, Wang et al.; Crit Rev Oncol Hematol, epub 7 Dec). The title was seen only truncated, and the PubMed page would not load (cookie wall).</li>
+  </ul>
+</main>
+</body>
+</html>
