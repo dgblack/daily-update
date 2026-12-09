@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-09</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-09</h1>
+  <p class="sub">It is a quiet day. The top items are an open-source toolkit for reproducible teleoperation and XR user studies, a study by Kuchenbecker and colleagues on how people perceive ultrasonic friction modulation, and a 593-patient cohort comparing HoloLens&nbsp;2 navigation with freehand cup placement in hip arthroplasty. Sources: the arXiv API (6&ndash;8 Dec), PubMed E-utilities (6&ndash;9 Dec), Crossref (records created 7&ndash;9 Dec), and web searches for news, companies and social posts. Google Scholar redirected to a Google sync page again, so it was not used.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.12063" target="_blank" rel="noopener">OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems</a></h3>
+    <p class="meta">Chhajed H, Eaton M, Ganj A, Huang Z, et al. (15 authors) &middot; arXiv cs.HC, 7 Dec 2026</p>
+    <p>An open-source ecosystem for running user studies across XR, robotic and mobile systems. It provides a cross-platform sensor-data pipeline and online evaluation infrastructure. The authors demonstrate it with an XR perceptual-quality study and a study on the reproducibility of robotic teleoperation. The abstract gives no numbers.</p>
+    <p><em>Why it matters:</em> shared tooling could make teleoperation and MR user studies easier to replicate and compare.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43154581/" target="_blank" rel="noopener">Intensity perception of time-compensated frictional changes</a></h3>
+    <p class="meta">Rohou-Claquin B, Kuchenbecker KJ, Gueorguiev D &middot; J R Soc Interface 23(245):20260915, Dec 2026 &middot; <a href="https://doi.org/10.1098/rsif.2026.0915" target="_blank" rel="noopener">doi</a></p>
+    <p>Participants rated how strongly they felt friction drop under ultrasonic-lubrication pulses on a surface-haptic display. Pulse amplitude and transition time both significantly affected perceived intensity. Perceived intensity tracked the reduction in tangential force more closely than the transition duration. The abstract gives no sample size.</p>
+    <p><em>Why it matters:</em> it gives perceptual design rules for friction-based haptic cues, which could be used in touchscreen or AR guidance interfaces.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.3389/fsurg.2026.1949316" target="_blank" rel="noopener">A CT-based mixed-reality navigation vs. the conventional freehand technique for acetabular component positioning in primary total hip arthroplasty: a retrospective comparative cohort study</a></h3>
+    <p class="meta">Fei T, Meng X, Wu X, Xia Q, et al. (6 authors) &middot; Frontiers in Surgery, Crossref record created 8 Dec 2026</p>
+    <p>A retrospective cohort of 593 THA patients: 167 navigated with HoloLens&nbsp;2 and 426 freehand. Before adjustment, 83.8% of navigated cups were placed in the target zone, against 38.7% freehand. The authors report that the difference held after regression and overlap weighting. This summary comes from the Crossref abstract.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1115/detc2026-194807" target="_blank" rel="noopener">A Modular Framework for Comparative Evaluation of Teleoperation Modalities</a></h3>
+    <p class="meta">Valentine L, Amiri Golilarz N, Chauhan V, Korivand S &middot; ASME IDETC/CIE 2026 (Vol. 6), Crossref record created 8 Dec 2026</p>
+    <p>The paper compares hand tracking, keyboard input and GPT-4o voice commands for teleoperating a 7-DoF manipulator. The keyboard was the most reliable and had the lowest latency. LLM voice control had higher latency and more variability. This summary comes from the Crossref abstract.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/admt.71525" target="_blank" rel="noopener">Shape-Dependent Biaxial Piezoresistive Responses of Monolithic Stretchable Hydrogel Sensor Patches for Multidirectional Wrist Motion Recognition in Robotic Teleoperation</a></h3>
+    <p class="meta">Bao Y, Guo H, Gao X, Lei S, et al. (10 authors) &middot; Advanced Materials Technologies, Crossref record created 9 Dec 2026</p>
+    <p>A stretchable hydrogel strain-sensor wristband, combined with machine-learning classification, recognises wrist motions and drives a 3-DoF robot arm in real time. This summary comes from the Crossref abstract, which gives no accuracy figures.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1115/detc2026-192748" target="_blank" rel="noopener">Exploring the Impact of the Combination of Haptic Gloves and VR Treadmills on Presence and Usability of a Virtual Reality Experience</a></h3>
+    <p class="meta">Gambelli Fenili E, Agostinelli T, Mengoni M &middot; ASME IDETC/CIE 2026 (Vol. 2B), Crossref record created 8 Dec 2026</p>
+    <p>In a within-subjects study (n=162) in a virtual museum, the controller-only condition scored highest for both presence and usability, and the haptic-glove conditions scored lower on usability.</p>
+    <p><em>Why it matters:</em> it is a reminder that adding haptic hardware does not automatically improve presence, which matters when choosing operator-side interfaces.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1115/detc2026-188404" target="_blank" rel="noopener">Mixed-Reality Testing Environment for Human-Machine Symbiosis: Controlling the VR Environment in Real Time Through Coupling With Vicon and Industrial Robots</a></h3>
+    <p class="meta">Saurbier S, Sutschet S, Hemberger J, Nobis S, et al. &middot; ASME IDETC/CIE 2026 (Vol. 2B), Crossref record created 8 Dec 2026</p>
+    <p>A virtual handheld tool follows an industrial robot's end effector in real time, using Vicon tracking, so users can reach out in VR and touch the physical end effector. The robot acts as passive haptic co-location, a pattern related to MR teleoperation with physical proxies.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.09925" target="_blank" rel="noopener">ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos</a></h3>
+    <p class="meta">Kim B, Park SH, Sim S, Moon S, Shin J &middot; arXiv cs.RO, 6 Dec 2026</p>
+    <p>A per-keypoint contact intensity, auto-labelled on about 1M egocentric videos, is added to the action representation of bimanual policies for two 20-DoF hands. With 20 teleoperated demonstrations, average success rose from 17.2% (the strongest baseline) to 41.7%.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.10647" target="_blank" rel="noopener">ActionCap: Robot Action Logs as Free Supervision for Motion Captioning</a></h3>
+    <p class="meta">He R, Dong Q, Shah NA, Ordonez V &middot; arXiv cs.CV, 7 Dec 2026</p>
+    <p>Action logs from teleoperated robot video (DROID) supervise motion captioning: 536,030 atomic motion facts were extracted from 74,591 episodes. Captioning scores improve by 17.9% on average across four base models on the held-out teleoperated split.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; elastography</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43155418/" target="_blank" rel="noopener">Utility of Novel Two-Dimensional Endoscopic Ultrasound Shear Wave Elastography for Diagnosing Chronic Pancreatitis</a></h3>
+    <p class="meta">Yamashita Y, Hirata S, Wan K, Nakahata A, et al. (15 authors) &middot; Dig Endosc 38(12):e70354, Dec 2026 &middot; <a href="https://doi.org/10.1111/den.70354" target="_blank" rel="noopener">doi</a></p>
+    <p>In 49 patients, EUS 2D-SWE values were higher in chronic pancreatitis (Rosemont classification, p=0.004). A 1.95&nbsp;m/s cutoff gave 81% sensitivity, 72% specificity and AUROC 0.80.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43146044/" target="_blank" rel="noopener">Diagnostic value of ultrasound technology for thyroid nodules: a systematic review and network meta-analysis</a></h3>
+    <p class="meta">Meng Q, Zhang X, Zhang M, Yang C, et al. (7 authors) &middot; Quant Imaging Med Surg 16(12):930, Dec 2026 &middot; <a href="https://doi.org/10.21037/qims-2026-1680" target="_blank" rel="noopener">doi</a></p>
+    <p>69 studies were reviewed, and 18 comparative studies (40 arms) were network-meta-analysed. ARFI elastography had a sensitivity of 0.815 and a specificity of 0.899. CEUS had a sensitivity of 0.801 and a specificity of 0.861.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43155256/" target="_blank" rel="noopener">Ultrasound shear wave elastography for differentiating individuals with chronic non-specific low back pain and active myofascial trigger points from asymptomatic controls: a matched case-control study</a></h3>
+    <p class="meta">Sucharit W, Adchaithor P, Thi Thuy Linh P, Thammaroj P, et al. &middot; Eur Spine J, epub 9 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00586-026-10563-6" target="_blank" rel="noopener">doi</a></p>
+    <p>32 patients were matched to 32 controls. Quadratus lumborum shear-wave speed was higher in patients by an adjusted 0.36&nbsp;m/s (95% CI 0.18&ndash;0.55), with AUC 0.79. Psoas major showed no difference.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.13242" target="_blank" rel="noopener">Multimodal large language models can match human raters when comparing the quality of photoacoustic images</a></h3>
+    <p class="meta">Gr&ouml;hl J, Cotrufo B, Murugan R, Kalloor Joseph F, Meiburger K &middot; arXiv cs.CV, 8 Dec 2026</p>
+    <p>Eleven multimodal LLMs were benchmarked on 436 human-labelled images from nine photoacoustic datasets. The models named the modality correctly in only 6% of answers. For single-image ratings, agreement with humans was weak for open models (Kendall &tau;<sub>b</sub> 0.13&ndash;0.26) and moderate for proprietary models (0.33&ndash;0.51), against 0.67 between human raters. In pairwise choice, some proprietary models reached 0.59&ndash;0.75.</p>
+    <p><em>Why it matters:</em> LLM-based image-quality scoring might be usable for ultrasound acquisition feedback, but only in pairwise form and not yet reliably.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches found no company announcements or news dated 6&ndash;9 Dec on robotic or tele-ultrasound, telesurgery, handheld ultrasound or haptics (Butterfly, Clarius, Exo, Dopl, Apricity, Vexev, HaptX, Haply, Shadow and others). The most recent items they returned had already been reported. LinkedIn and X searches returned only profile pages, with no dated posts from this week that I could verify.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and revised first-round submissions for IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported yesterday).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as Crossref metadata with no abstract. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1145/3844665.3859468" target="_blank" rel="noopener">Predictive Video Streaming for Immersive 6G Teleoperation: From Stream Metrics to Task Performance</a> (&Scaron;abanovi&cacute;, Schippers, Wagner, Schippers et al.; CoNEXT 2026, Crossref 8 Dec). The record has no abstract, and I did not open it.</li>
+    <li><a href="https://doi.org/10.1109/lra.2026.3761656" target="_blank" rel="noopener">Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation</a> (Yang, Chen, Chen, Liu et al.; IEEE RA-L, Crossref 7 Dec). The record has no abstract.</li>
+    <li><a href="https://doi.org/10.1007/978-3-032-28524-9_77" target="_blank" rel="noopener">Numerical Analysis of a Delay-Robust Teleoperation System Implemented in MATLAB/Simulink Extended Version</a> (St&#259;nescu, G&#259;iceanu, Marin, Solomon et al.; Springer LNCE, Crossref 8 Dec). The record has no abstract.</li>
+    <li><a href="https://doi.org/10.1109/acfpe71811.2026.11810374" target="_blank" rel="noopener">The Design and Implementation of a VR Teleoperation System for a Humanoid Robot in a PDLOR System</a> (Wang, Ma, Du, Yu et al.; ACFPE 2026, Crossref 8 Dec). The record has no abstract.</li>
+    <li><a href="https://doi.org/10.33545/surgery.2026.v10.i12a.93046" target="_blank" rel="noopener">Comparative evaluation of fluorescence-guided and conventional assessment of bowel viability during emergency laparotomy: A prospective observational study</a> (Sridhar, Ravidas, Patil; Int J Surg Sci, Crossref 8 Dec). The record has no abstract.</li>
+  </ul>
+</main>
+</body>
+</html>
