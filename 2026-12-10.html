@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-10</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-10</h1>
+  <p class="sub">The headline is the Nature paper from the FDA IDE transcontinental telesurgery trial between the USA and Angola. Also new: a 3,387-case real-world study of da&nbsp;Vinci&nbsp;5 force feedback, and an AR headset used to estimate the shape of a flexible photoacoustic transducer (Bell lab). Sources: the arXiv API (8&ndash;9 Dec), PubMed E-utilities (entries 7&ndash;10 Dec), Crossref (records created 9&ndash;10 Dec; one query was rate-limited), and web searches for news, companies and social posts. Google Scholar redirected to a Google sync page again, so it was not used.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43161480/" target="_blank" rel="noopener">Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial</a></h3>
+    <p class="meta">Patel V, Lutucuta S, Paxi A, Direito F, et al. (24 authors) &middot; Nature, online 9 Dec 2026 &middot; <a href="https://doi.org/10.1038/s41586-026-11441-3" target="_blank" rel="noopener">doi</a></p>
+    <p>This is the peer-reviewed report of the FDA IDE trial (NCT07130708) of robotic telesurgery between the USA and Angola. The authors conclude that transcontinental telesurgery was reproducible when it used dedicated connectivity, continuous monitoring and predefined contingency pathways. They report that all prospective procedures finished without network-related interruptions or serious perioperative complications. The PubMed abstract does not give the number of cases.</p>
+    <p><em>Why it matters:</em> this is the first Nature-level clinical evidence for long-haul telesurgery. Its network, monitoring and contingency framework is a ready reference for safety arguments in tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43161518/" target="_blank" rel="noopener">A retrospective cohort study of the impact of force feedback on robotic-assisted hernia repair</a></h3>
+    <p class="meta">Preston J, Mostellar R, Pakula A, Gatta P, et al. (6 authors) &middot; Surg Endosc, epub 9 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00464-026-13479-w" target="_blank" rel="noopener">doi</a></p>
+    <p>The study covers 3,387 hernia repairs by 428 surgeons on da&nbsp;Vinci&nbsp;5 with Force Feedback. Median applied forces were 1.89&nbsp;N for hiatal, 1.98&nbsp;N for inguinal and 2.16&nbsp;N for ventral repairs. Higher feedback settings were associated with lower median force: 2.21&nbsp;N with feedback off and 1.78&nbsp;N on the high setting. Several authors are Intuitive employees or consultants.</p>
+    <p><em>Why it matters:</em> this is rare large-scale field data on how haptic gain affects the forces surgeons apply. It is useful context for transparency versus gain-scaling trade-offs.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43157378/" target="_blank" rel="noopener">Augmented reality-assisted flexible transducer shape fitting for photoacoustic imaging</a></h3>
+    <p class="meta">Zhang J, Zhang J, Bell MAL &middot; Photoacoustics 52:100910, Dec 2026 &middot; <a href="https://doi.org/10.1016/j.pacs.2026.100910" target="_blank" rel="noopener">doi</a></p>
+    <p>A head-mounted AR device captures 3D point clouds of a flexible array to estimate where its elements are for beamforming. The minimum RMSE was 1.16&nbsp;mm. Median target-depth deviations in phantoms were 0.46&nbsp;mm and 0.28&nbsp;mm, significantly better than a PCA-only baseline (p&nbsp;&lt;&nbsp;0.05).</p>
+    <p><em>Why it matters:</em> it uses headset depth sensing as an ultrasound and photoacoustic calibration tool, much as MR headsets are used for probe and patient tracking in tele-ultrasound.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1177/01423312261510779" target="_blank" rel="noopener">Robust synchronization of teleoperation systems with time-varying delay based on adaptive second-order nonsingular fast terminal sliding-mode control</a></h3>
+    <p class="meta">Mezghani Ben Romdhane N, Boucetta R, Damak T &middot; Trans Inst Meas Control, Crossref record created 9 Dec 2026</p>
+    <p>The paper proposes an adaptive second-order NFTSM controller for master&ndash;slave tracking under parametric uncertainty, disturbances and time-varying delay. Stability is proven with Lyapunov theory, and the controller is compared in simulation only. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43160559/" target="_blank" rel="noopener">Improved postoperative alignment in total knee arthroplasty using NextAR navigation combined with patient-specific instrumentation</a></h3>
+    <p class="meta">Ferreira A, Denis-Aubr&eacute;e P, Villard A, Hamadouche M, et al. &middot; Orthop Traumatol Surg Res, epub 9 Dec 2026 &middot; <a href="https://doi.org/10.1016/j.otsr.2026.105049" target="_blank" rel="noopener">doi</a></p>
+    <p>In 81 TKA patients, adding NextAR augmented-reality navigation to patient-specific instruments reduced deviation from the mechanical axis from 4.1&deg;&nbsp;&plusmn;&nbsp;2.3&deg; to 1.9&deg;&nbsp;&plusmn;&nbsp;1.5&deg; (p&nbsp;&lt;&nbsp;0.001). The cost was about 6 extra minutes of operating time, and the learning curve was about 20 cases.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.14378" target="_blank" rel="noopener">Dataset as Policy: Generalizing Dexterity through Agentic Composition</a></h3>
+    <p class="meta">Li J, Zhu D, Jia J, Dong J, et al. (8 authors) &middot; arXiv cs.RO, 9 Dec 2026</p>
+    <p>A coding agent composes contact-motion snippets, segmented from a public 300-hour teleoperation dataset of two 22-DoF tactile hands, into programs for new tasks, with no policy training. On a real robot it succeeds in 80% of trials. A coding agent without the snippets succeeds in 18%, and a VLA fine-tuned on the same data succeeds in 0%.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.14623" target="_blank" rel="noopener">DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand&ndash;Object Interactions</a></h3>
+    <p class="meta">Miao K, Li J, Yin B, Mo Y &middot; arXiv cs.RO, 9 Dec 2026</p>
+    <p>A hand-only retargeter for teleoperation is supervised with contact-consistent hand&ndash;object pairs from simulated glove grasps, and it runs in about 1&nbsp;ms on a CPU. On three real tasks, mean success was 88.3%, against 50.0% for DexPilot and 48.3% for GeoRT.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; elastography</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.15261" target="_blank" rel="noopener">Three-Dimensional High-Sensitivity Ultrasound Microvascular Imaging for Assessment of Finger-Joint Synovitis in Suspected Inflammatory Arthritis</a></h3>
+    <p class="meta">Huang L, Wu T, Bardwell Speltz LJ, Lok UW, et al. (18 authors) &middot; arXiv physics.med-ph, 9 Dec 2026</p>
+    <p>In 152 finger joints from 38 participants, 3D HUMI was compared with contrast-enhanced MRI. Plane-by-plane HUMI correlated with MRI at Spearman 0.50, against 0.15 for power Doppler. It gave AUCs of 0.735 and 0.875 for the two MRI severity splits.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.13973" target="_blank" rel="noopener">Contrast-Free Phase-Resolved Ultrasound Imaging of Myocardial Microvasculature in the Beating Heart</a></h3>
+    <p class="meta">Huang L, Lu S, Yin J, Wu T, et al. (13 authors) &middot; arXiv eess.IV, 8 Dec 2026</p>
+    <p>An ultrafast, contrast-free method images intramyocardial flow across the cardiac cycle. In nine Langendorff-perfused porcine hearts, its metrics correlated with measured coronary flow at r&nbsp;=&nbsp;0.770&ndash;0.924. The authors also show an open-chest in vivo demonstration.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.12248" target="_blank" rel="noopener">Grassmannian Splatting 2: A Needle Tracker Based on Gr(2,4) Geometric Rendering</a></h3>
+    <p class="meta">Dave S, Berman AM &middot; arXiv cs.CV, 8 Dec 2026</p>
+    <p>An untrained, purely geometric tracker estimates 3D needle pose and velocity from 2D B-mode frames. It was tested only in k-Wave simulation. When the tip leaves the imaging plane, it has lower tip error than a 2D line detector, and it recovers insertion speed to within about 10%. The authors state that it fails at steep insertion angles.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1177/1742271x261499124" target="_blank" rel="noopener">Validation of shear-wave elastography for detecting Kager&rsquo;s fat pad inflammation: a pilot study using MRI as the reference standard</a></h3>
+    <p class="meta">Aburabee AI, Leong SS, Khalid MS, Mohamad NS &middot; Ultrasound, Crossref record created 9 Dec 2026</p>
+    <p>In 33 patients, stiffness was 5.50&nbsp;m/s in MRI-positive cases against 2.76&nbsp;m/s otherwise (p&nbsp;&lt;&nbsp;0.001). Interobserver ICC was 0.98&ndash;1.00, and a 3.85&nbsp;m/s threshold gave an AUC of 0.979.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43152899/" target="_blank" rel="noopener">Two-dimensional shear wave elastography for diagnosing and monitoring EBV-associated infectious mononucleosis in children</a></h3>
+    <p class="meta">Song Y, Ma J, Wang H, Li D, et al. &middot; Pediatr Radiol, epub 8 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00247-026-06861-2" target="_blank" rel="noopener">doi</a></p>
+    <p>The study compared 72 children with EBV infectious mononucleosis against 30 controls. Liver stiffness was 5.9 against 4.6&nbsp;kPa, and lymph-node stiffness was 14.2 against 8.6&nbsp;kPa. The combined AUROC was 0.94, and stiffness returned to control levels by discharge.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43158726/" target="_blank" rel="noopener">Fluorescence imaging of gastrointestinal tumors using an EpCAM-targeting agent: a translational patient study</a></h3>
+    <p class="meta">Stibbe JA, de Valk KS, Deken MM, Mieog JSD, et al. (24 authors) &middot; Eur J Nucl Med Mol Imaging 54(1):107, 9 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00259-026-08225-2" target="_blank" rel="noopener">doi</a></p>
+    <p>A phase I trial in 16 volunteers was followed by a feasibility study in 12 patients with GI cancer. In open resections with viable tumour, the median tumour-to-background ratio was 1.9. No signal was seen at laparoscopy or in complete pathological responders, and the agent was well tolerated.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43157322/" target="_blank" rel="noopener">New 5-aminolevulinic acid fluorescence filter enhances glioma and background structure visualization: a controlled preclinical study</a></h3>
+    <p class="meta">Xu Y, Postell N, Comella Z, John KC, et al. &middot; Surg Neurol Int 17:647, Nov 2026 &middot; <a href="https://doi.org/10.25259/SNI_825_2026" target="_blank" rel="noopener">doi</a></p>
+    <p>The BLUE&nbsp;400&nbsp;S filter was compared with the standard BLUE&nbsp;400 filter in three GL261 mouse gliomas. Four blinded reviewers were more confident in the boundaries with BLUE&nbsp;400&nbsp;S, even though its red-channel signal-to-background ratio was lower. The study is small and preclinical.</p>
+    <p><em>Why it matters:</em> it is relevant to 5-ALA visualization in brain-tumour surgery, which connects to the hyperspectral fluorescence work.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43159751/" target="_blank" rel="noopener">Clinically deployed artificial intelligence systems in minimally invasive and robot-assisted surgery: scoping review</a></h3>
+    <p class="meta">Cella L, Paciotti M, Lughezzani G, Hung AJ, et al. &middot; BJS Open 10(6):zrag190 &middot; <a href="https://doi.org/10.1093/bjsopen/zrag190" target="_blank" rel="noopener">doi</a></p>
+    <p>Of 5,323 records screened, 20 studies covering 15 AI systems were included, and 7 of the systems were AR guidance. The review found only one randomized trial and no study at IDEAL stage 3. Median DECIDE-AI reporting compliance was 52%.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches found no company announcements dated this week on robotic or tele-ultrasound, handheld ultrasound or haptics (Butterfly, Clarius, Exo, Dopl, Apricity, HaptX, Haply, Force Dimension, Shadow). The news and LinkedIn results on telesurgery were older items, from June 2025 to November 2026, and most had already been reported. I found no news coverage of the Nature telesurgery paper yet. LinkedIn and X searches returned only profiles and undated snippets, with no dated posts from this week that I could verify.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and revised first-round submissions for IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as metadata, with no abstract or only a partial record. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1016/j.cjme.2026.100469" target="_blank" rel="noopener">Discrimination accuracy of haptic grating patterns in master-slave robot teleoperation</a> (Wei, Cui, Li, Tong, Wang; Chinese J Mech Eng, Crossref 9 Dec). The record has no abstract.</li>
+    <li><a href="https://doi.org/10.1016/j.ultrasmedbio.2026.11.012" target="_blank" rel="noopener">An Ultrasound Computational Framework for Fluid&ndash;Solid Interaction Elasticity Imaging</a> (Liang, Shi, Roy, Konofagou; Ultrasound Med Biol, Crossref 9 Dec). The record has no abstract.</li>
+    <li><a href="https://doi.org/10.1055/a-3011-1247" target="_blank" rel="noopener">Feasibility of robotic transcranial Doppler for large-vessel occlusion detection in stroke</a> (Ultraschall in der Medizin). Seen only in a truncated Crossref listing, so the title wording is unverified and I did not open it.</li>
+    <li><a href="https://doi.org/10.1186/s12938-026-01664-w" target="_blank" rel="noopener">Review of ultrasound techniques for noninvasive vascular elasticity measurement</a> (BioMed Eng OnLine). Seen only in a truncated Crossref listing, and I did not open it.</li>
+  </ul>
+</main>
+</body>
+</html>
