@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-11</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-11</h1>
+  <p class="sub">A quiet day. The main items are a transcontinental telerobotic mitral repair guided only by echocardiography, a shared-autonomy method that lets the operator choose among the robot's behaviours, and a cheap 1-DOF haptic knob for collecting teleoperated demonstrations. Sources: arXiv daily listings for 11 Dec (cs.RO, eess.IV, physics.med-ph, cs.HC), PubMed E-utilities (entries from the last 3 days), Crossref (records created 9&ndash;11 Dec), and web searches for news and social posts. The arXiv API and two Crossref queries were rate-limited (HTTP 429), and Google Scholar pages did not show up in search results, so coverage is thinner than usual.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation</a><a href="#us">Ultrasound &amp; remote health</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43163532/" target="_blank" rel="noopener">Transcontinental telerobotic transcatheter mitral edge-to-edge repair with pure echocardiographic guidance</a></h3>
+    <p class="meta">Wang C, Rao Z, Pan X, Zhu D &middot; Structural Heart 11(1):101150 (eCollection Jan 2027; entered PubMed this week) &middot; <a href="https://doi.org/10.1016/j.shj.2026.101150" target="_blank" rel="noopener">doi</a></p>
+    <p>The PubMed abstract gives only highlights. It says transcontinental telerobotic TEER is feasible in selected patients with degenerative mitral regurgitation, and that trained, experienced operators can perform it with good stability and accuracy. No patient numbers or latency figures are given.</p>
+    <p><em>Why it matters:</em> this is long-distance teleoperation in which ultrasound (echocardiography) is the only image guidance, which is close to the remote-imaging loop in tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.17166" target="_blank" rel="noopener">What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy</a></h3>
+    <p class="meta">Liu YI, George A, Kim D-K, Loghmani R, et al. (7 authors) &middot; arXiv cs.RO, listed 11 Dec 2026</p>
+    <p>COMPASS previews the distinct behaviours a diffusion policy can produce, and the operator picks one to express intent; the policy weights stay unchanged. On three long-horizon bimanual tasks on a Unitree G1, it followed operator intent in more than 80% of episodes. Compared with policy-steering baselines, it doubled the success rate, cut operator inputs from 8&ndash;14 to 2&ndash;6, and cut the out-of-distribution rate from 8&ndash;34% to 0&ndash;2%.</p>
+    <p><em>Why it matters:</em> it is a concrete shared-control interface in which a remote operator selects among autonomous behaviours rather than steering continuously.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.16675" target="_blank" rel="noopener">SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time</a></h3>
+    <p class="meta">Ding J, Luo Y, Liu Y, Li W, et al. (6 authors, incl. Busam, Beetz) &middot; arXiv cs.RO, listed 11 Dec 2026</p>
+    <p>An open-source 1-DOF haptic knob, costing about $50, is added to a SpaceMouse and renders contact force as resistance while demonstrations are collected. Fine-tuning a simulation-trained policy on 30 SHEAR demonstrations (10 minutes to collect) gave 25% higher peg-in-hole success than SpaceMouse demonstrations, at lower contact forces. The stall-contact ratio fell by 89% in the demonstrations and by 40% in the learned policy.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43158323/" target="_blank" rel="noopener">The augmented shoulder surgeon: current applications and future directions of augmented reality in shoulder surgery. A narrative review</a></h3>
+    <p class="meta">Said HG, Fadle AA, Said MH, Khalifa AA &middot; SICOT J 12:100, epub 9 Dec 2026 &middot; <a href="https://doi.org/10.1051/sicotj/2026092" target="_blank" rel="noopener">doi</a></p>
+    <p>This narrative review covers ten years of AR in shoulder surgery: training, preoperative planning, intraoperative use in arthroplasty, remote arthroscopy training and telerehabilitation. It gives no pooled numbers.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; remote health</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43164343/" target="_blank" rel="noopener">The equity gap in point-of-care cardiovascular ultrasound</a></h3>
+    <p class="meta">Verma R, Patel S, El-Sherbini AH, Connelly E, et al. (6 authors) &middot; Curr Opin Cardiol, epub 7 Dec 2026 &middot; <a href="https://doi.org/10.1097/HCO.0000000000001362" target="_blank" rel="noopener">doi</a></p>
+    <p>The review argues that tele-ultrasound and task-shifting can widen access to cardiac POCUS, but notes that the supporting studies are mostly small, observational and heterogeneous. AI-guided acquisition looks promising for LV systolic function, but external validation is limited.</p>
+    <p><em>Why it matters:</em> it is a useful citation for the access and evidence gap that tele-ultrasound proposals address.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.58532/nbennurasss2b2p1c9" target="_blank" rel="noopener">Telesurgery in modern surgical practice: technology, clinical applications, challenges, ethical considerations, and future roadmap for India</a></h3>
+    <p class="meta">Kumar MV &middot; Book chapter, IIP Series (Advances in Surgical Science), Crossref record created 11 Dec 2026</p>
+    <p>The chapter reviews the history of telesurgery, enabling technology (5G, robotic platforms, haptics), clinical evidence, latency, legal and ethical issues, and an implementation roadmap for India. It is a general overview, not new data.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43163958/" target="_blank" rel="noopener">Systematic review: the role of artificial intelligence in medical spectral imaging</a></h3>
+    <p class="meta">Willems S, De Winne J, Jain I, De Muynck R, et al. (8 authors) &middot; J Biomed Opt 31(12):120901, epub 9 Dec 2026 &middot; <a href="https://doi.org/10.1117/1.JBO.31.12.120901" target="_blank" rel="noopener">doi</a></p>
+    <p>The review covers 174 papers on AI analysis of medical hyperspectral imaging, including surgical guidance in brain surgery and tumour detection in biopsies. Its main recommendation is to split data by patient: pixel-wise splits leak patient information and overstate performance.</p>
+    <p><em>Why it matters:</em> it bears directly on how hyperspectral brain-tumour classifiers are evaluated, including the reviewer expectations on data splitting.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.15574" target="_blank" rel="noopener">A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis</a></h3>
+    <p class="meta">Mejia-Romero S, Nemargut JP &middot; arXiv cs.CV (cross-listed to eess.IV), listed 11 Dec 2026</p>
+    <p>This is a low-cost pipeline with two USB cameras, covering synchronization, calibration, 2D pose estimation, multi-view triangulation and gait variables. Intrinsic calibration reached sub-pixel reprojection error, and software synchronization stayed within one frame. The gait results are preliminary.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches found no company announcements dated this week on robotic or tele-ultrasound, handheld ultrasound, telesurgery platforms or haptics (Butterfly, Clarius, Exo, Dopl, Apricity, HaptX, Haply, Force Dimension, Sovato, Proximie). News searches for telesurgery returned items from June&ndash;November 2026 that have mostly been reported already, and I found no press coverage yet of the Nature USA&ndash;Angola telesurgery paper from yesterday's report. LinkedIn and X searches returned only older posts, and none were from this week.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and revised first-round submissions for IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These were seen only as Crossref metadata with no abstract, and the publisher pages could not be opened. Their contents have not been verified.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.23736/s2724-6051.26.07290-3" target="_blank" rel="noopener">First reported human Starlink-enabled telesurgery: robot-assisted radical prostatectomy through a low-Earth-orbit satellite network</a> (Beatrici, Cei, Santarelli, Pasquini, et al.; Minerva Urology and Nephrology, Crossref 11 Dec). Could not open (publisher returned 403).</li>
+    <li><a href="https://doi.org/10.1007/s44430-026-00058-w" target="_blank" rel="noopener">An extended reality teleoperation framework for robotic manipulators with state-feedback synchronization</a> (Azzam, Breidi, Aqlan; Discover Robotics, Crossref 11 Dec). Could not open (redirected to a login page).</li>
+    <li><a href="https://doi.org/10.1016/j.bas.2026.107662" target="_blank" rel="noopener">The future of spinal canal decompression: tele-robotic system for high-speed drilling with simulated haptic feedback</a> (Vinca, Kunz, Hmimidi, Angeloski, et al.; Brain and Spine, Crossref 11 Dec; the title is misspelled in the record). Could not open (redirect page only).</li>
+    <li><a href="https://doi.org/10.1016/j.bjoms.2026.10.255" target="_blank" rel="noopener">FP95 Remote synchronised virtual reality training in oral and maxillofacial surgery (OMFS) in VRiMS WinS Group</a> (Lim, Chin, Mahmood, et al.; Br J Oral Maxillofac Surg, Crossref 10 Dec). Conference abstract with no abstract text in the record; not opened.</li>
+  </ul>
+</main>
+</body>
+</html>
