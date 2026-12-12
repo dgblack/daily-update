@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-12</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-12</h1>
+  <p class="sub">A quiet Saturday, since arXiv posts no new listings on weekends. The main items are the first Starlink telesurgery paper, now with an abstract and latency figures, and a 308-patient micro-ultrasound biopsy study. Sources: PubMed E-utilities (last 3 days), arXiv listings for 11 Dec (cs.RO, eess.IV, physics.med-ph, cs.HC; checked for items not covered yesterday), Crossref (records created 10&ndash;12 Dec; two of four queries were rate-limited), Semantic Scholar, and web searches for news and social posts. Google Scholar redirected every automated query, so it could not be checked.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation</a><a href="#us">Ultrasound &amp; remote health</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43170335/" target="_blank" rel="noopener">First reported human Starlink-enabled telesurgery: robot-assisted radical prostatectomy through a low-Earth-orbit satellite network</a></h3>
+    <p class="meta">Beatrici E, Cei F, Santarelli V, Pasquini P, et al. (10 authors) &middot; Minerva Urology and Nephrology, epub 11 Dec 2026 &middot; yesterday this was listed under Other Links as an unopened DOI; the abstract is now on PubMed</p>
+    <p>This was a prospective case between two Belgian institutions, with the patient-side robot 25 km from the surgeon and the connection running over Starlink LEO satellites. Mean latency was 110 ms (SD 6.6), mean jitter 29 ms and packet loss 0.08. Console time was 128 min of 150 min total, blood loss was 200 mL, and there were no complications and no takeover by the local backup surgeon.</p>
+    <p><em>Why it matters:</em> these are the first published network figures for satellite-linked clinical teleoperation. They suggest LEO links could work for remote ultrasound in places without fibre.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.3389/fruro.2026.1951795" target="_blank" rel="noopener">Micro-ultrasound in diagnostics of prostate cancer &ndash; diagnostic accuracy of micro-ultrasound guided prostate biopsy</a></h3>
+    <p class="meta">Cholstauskas G, Len&ccaron;iauskas P, Palaima N, Au&scaron;kalnis S &middot; Frontiers in Urology 6, published 11 Dec 2026</p>
+    <p>This was a prospective single-centre study of 308 biopsy-na&iuml;ve men, comparing micro-US targeted biopsy (PRI-MUS &ge;3), 12-core systematic biopsy, and both combined. csPCa was detected in 59.1% with targeted biopsy and 53.8% with systematic biopsy. Targeted-only biopsy found 11.0% of csPCa cases and systematic-only found 5.5%, and the number needed to biopsy was 9 for targeted versus 18 for systematic. The paper reports a slightly different p-value in its Results and its Discussion.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43162345/" target="_blank" rel="noopener">The surgeon decides, the robot assists: Why the future of knee arthroplasty is augmentation, not autonomy!</a></h3>
+    <p class="meta">Hirschmann MT, Kayaalp ME, Aichmair A, Baldini A, et al. (large consensus author group) &middot; KSSTA, epub 10 Dec 2026 &middot; <a href="https://doi.org/10.1002/ksa.70739" target="_blank" rel="noopener">doi</a></p>
+    <p>This editorial proposes five principles and an evidence threshold for systems that go beyond task-level autonomy. It names haptic boundaries as the most promising form of augmentation. It reports no data.</p>
+    <p><em>Why it matters:</em> it is a citable, broadly signed clinical position favouring human-in-the-loop and haptically constrained robots over autonomy.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.16040" target="_blank" rel="noopener">When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance</a></h3>
+    <p class="meta">Li H, Xu Y, Dong Y, Shen Y, et al. (6 authors) &middot; arXiv cs.RO, listed 11 Dec 2026</p>
+    <p>The study compares pose trackers for handheld demonstration collection; the HTC VIVE Ultimate Tracker was the most accurate. Policy performance fell by less than 10% while relative pose noise stayed under about 4.5 mm and 0.7&deg;. Adding clean teleoperation data in a second training stage reduced the damage from noisy trajectories.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.16065" target="_blank" rel="noopener">Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity</a></h3>
+    <p class="meta">Yuan Y, Zhang C, Liang W, Jin Z, Gao Y &middot; arXiv cs.RO, listed 11 Dec 2026</p>
+    <p>This is an 11-actuator asymmetric hand, designed after a review of 59 existing hands. In simulated teleoperated hold-and-pull trials it succeeded 7/10 times, compared with 3/10 and 1/10 for two baseline hands. The results are simulation only.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43164971/" target="_blank" rel="noopener">Experiential Demand in Mixed Reality-Supported Cardiopulmonary Resuscitation Training: Mixed Methods Analysis</a></h3>
+    <p class="meta">Maiershon D, Feinstein Y, Daitch V, Giron J, et al. &middot; JMIR Formative Research, epub 10 Dec 2026 &middot; <a href="https://doi.org/10.2196/100384" target="_blank" rel="noopener">doi</a></p>
+    <p>117 first-year medical students were randomized to mixed-reality or manikin CPR practice. Motivation, self-efficacy and satisfaction did not differ between groups. Only an exploratory group &times; sex interaction on perceived workload was significant.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; remote health</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.15872" target="_blank" rel="noopener">A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies</a></h3>
+    <p class="meta">Zhao M, Huang J, Jiang Z, Pratt W, et al. (7 authors) &middot; arXiv cs.HC, listed 11 Dec 2026</p>
+    <p>This is a workshop proposal that describes &ldquo;design fragmentation&rdquo; across the remote-care pathway, from data collection to clinician action, and plans a co-authored white paper. It has no robotics or ultrasound content, but it may be a venue for tele-ultrasound interaction work.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.15958" target="_blank" rel="noopener">AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose</a></h3>
+    <p class="meta">Toha TR, Zhang G, Wang Z, Chen T, et al. (5 authors) &middot; arXiv cs.CV, listed 11 Dec 2026</p>
+    <p>Six body-worn IMU and UWB tags drive full-body pose and an avatar with no camera at run time. The body was placed 7.6 cm from the reference position, compared with 11.6 cm for the best baseline, at 27.5 ms per 30 Hz update. The authors suggest home rehabilitation as an application.</p>
+    <p><em>Why it matters:</em> camera-free, room-anchored body pose could feed patient models in mixed-reality teleoperation when the patient cannot be seen by a camera.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43173788/" target="_blank" rel="noopener">Effect of 3D Reconstruction Imaging Models on Clinical Outcomes in Minimally Invasive Liver Surgery: A Systematic Review and Meta-Analysis</a></h3>
+    <p class="meta">Adil K, Hajibandeh S, Kadamapuzha J, Jegatheeswaran S, et al. &middot; Cancers (Basel), 2026 &middot; <a href="https://doi.org/10.3390/cancers18233737" target="_blank" rel="noopener">doi</a></p>
+    <p>This meta-analysis pooled nine retrospective cohorts with 875 patients. 3D reconstruction models were associated with less conversion to open surgery (OR 0.39), less blood loss (&minus;93 mL) and fewer bile leaks (OR 0.22). Operative time and R0 resection rates did not differ.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43172964/" target="_blank" rel="noopener">Fluorescence-Guided Preclinical Precision Radiation Treatment and Quantitative Response Assessment</a></h3>
+    <p class="meta">Zhang S, Chen J, Huang Y, Zhao N, et al. &middot; Radiation Research, 2026 &middot; <a href="https://doi.org/10.1667/RADE-26-00037.1" target="_blank" rel="noopener">doi</a></p>
+    <p>This is a fluorescence molecular tomography/CT platform for image-guided irradiation of small animals. FMT tumour volume correlated with CT at R&sup2; = 0.94, and FMT diameter correlated with histology at R&sup2; = 0.93. The work is preclinical and outside surgery, so it is only loosely relevant.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Searches found no company releases dated this week from the listed ultrasound, telesurgery or haptics firms. The latest items found were GE HealthCare&rsquo;s ViewPoint Ultra (23 Nov) and the ACS telesurgery coverage, both reported earlier. LinkedIn and X searches returned profile pages and older papers. The only on-topic social item was a LinkedIn post about a Starlink telesurgery using MicroPort Toumai; it is under Other Links because only the search snippet was visible and it carried no year.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and revised first-round submissions for IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These items were not opened or verified, and their contents are not summarized.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1109/cacs67552.2025.11288219" target="_blank" rel="noopener">Design and Implementation of a Robotic Arm Remote Ultrasound Scanning System&hellip;</a> (Zhang H-J, Lu P-W, Wang H-W, Lee P-L; 2025 CACS, Crossref record created 11 Dec 2026). Crossref metadata only, with no abstract; not opened.</li>
+    <li><a href="https://doi.org/10.67914/ijmes/rsa/1.2/43-52" target="_blank" rel="noopener">Mechanical Design Optimization of a Planar Five-Bar Haptic Device Using Genetic Optimization Method</a> (Maaroof, Al-Mallah; Int J Multidisciplinary Engineering Sciences, Crossref 11 Dec). Seen only in the Crossref record; not opened.</li>
+    <li><a href="https://at.linkedin.com/in/peter-unger-95a1bb43" target="_blank" rel="noopener">&ldquo;Toumai&reg; Enables the World&rsquo;s First Starlink-Enabled Telesurgery&rdquo;</a> (LinkedIn). Search snippet only; it is behind a login and has no visible date.</li>
+    <li><a href="https://www.therobotreport.com/prismax-launches-teleop-platform-for-robotic-arms/" target="_blank" rel="noopener">PrismaX launches teleop platform for robotic arms</a> (The Robot Report). Seen in search results with no date shown; not opened.</li>
+  </ul>
+</main>
+</body>
+</html>
