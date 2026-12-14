@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-14</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-14</h1>
+  <p class="sub">Today's highlights are a bibliometric roadmap of teleoperation research, a semantic (non-video) teleoperation channel that runs at about 11&nbsp;kbps, and a registration method from Goksel&rsquo;s group built on foundation-model features. Sources: the Monday arXiv listings (cs.RO, eess.IV, cs.HC, physics.med-ph), PubMed E-utilities (80 hits entered 10&ndash;14 Dec), Crossref (records created 11&ndash;14 Dec; three of five queries were rate-limited), Semantic Scholar (partly rate-limited), and web searches for news and social posts. Google Scholar redirected the automated queries and could not be checked. Items already reported were skipped, including the Starlink telesurgery prostatectomy, the Nature FDA IDE telesurgery trial and the SWE-targeted prostate biopsy study.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound &amp; elastography</a><a href="#comm">Communications</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/rob.70402" target="_blank" rel="noopener">Teleoperation Roadmap: Priorities and Future Directions</a></h3>
+    <p class="meta">Rezaei V, Abbasi A, Khakpournia S, et al. &middot; Journal of Field Robotics, Crossref record 14 Dec 2026 &middot; summary from the abstract in the Crossref record</p>
+    <p>A bibliometric analysis of 6,268 teleoperation papers from 2010 to 2024 is combined with a scenario-based public survey. The authors find research moving from direct control toward human factors, and they argue that the operator's role is changing rather than disappearing.</p>
+    <p><em>Why it matters:</em> it is a citable framing for the human-in-the-loop argument behind human teleoperation, and useful for proposal background.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.26599/jicv.2026.9210121" target="_blank" rel="noopener">STVR: Semantic teleoperation video reconstruction for low-bandwidth remote driving</a></h3>
+    <p class="meta">Wang B, Huang Z, Wan Z, et al. &middot; Journal of Intelligent and Connected Vehicles, Crossref record 14 Dec 2026 &middot; summary from the abstract in the Crossref record</p>
+    <p>Instead of video pixels, the system sends the scene state, using about 11&nbsp;kbps, and reconstructs the view at the operator's end. In closed-loop tests, a machine driver collided in 1 of 73 hazard variants, compared with 37 when the same tests used H.265 video.</p>
+    <p><em>Why it matters:</em> it is the same idea as model-mediated teleoperation (send a model, not raw media), applied to bandwidth rather than delay, and it may transfer to tele-ultrasound over poor links.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.18860" target="_blank" rel="noopener">Registration-in-the-Loop Cross-Modal Similarity Learning from Foundation-Model Features</a></h3>
+    <p class="meta">Zeybekoglu OA, Tilly D, Goksel O &middot; arXiv eess.IV, 14 Dec 2026</p>
+    <p>The method learns a local similarity metric from frozen DINOv3 features and uses it inside optimization-based registration. On inter-patient cardiac MR-to-CT (MM-WHS) it reaches 83.5% Dice, against 65.8&ndash;79.6% for the comparison methods, and it reaches 90.9% Dice on AbdomenMRCT.</p>
+    <p><em>Why it matters:</em> learned cross-modal similarity is a candidate for ultrasound-to-MR/CT registration in guided procedures.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation, haptics &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.18126" target="_blank" rel="noopener">Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery</a></h3>
+    <p class="meta">Yan J, Zhang G, Lu Y, et al. &middot; arXiv cs.RO, 14 Dec 2026 &middot; summarized from the listing; check the abs page for details</p>
+    <p>The cannula is 2.2&nbsp;mm across, with a 0.85&nbsp;mm working channel and fiber shape sensing, and mean shape-sensing error was below 0.7&nbsp;mm. GPR compensation reduced maximum tip-tracking error by 63% in free space and 32% in a brain phantom. A teleoperated hemorrhage evacuation in a phantom is shown as a feasibility demonstration.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1177/01423312261510779" target="_blank" rel="noopener">Robust synchronization of teleoperation systems with time-varying delay based on adaptive second-order nonsingular fast terminal sliding-mode control</a></h3>
+    <p class="meta">Ben Romdhane NM, Boucetta R, Damak T &middot; Trans. Inst. Measurement and Control, 9 Dec 2026 (via Semantic Scholar)</p>
+    <p>An adaptive sliding-mode controller handles tracking under parametric uncertainty, disturbances and time-varying delay, with stability shown by Lyapunov analysis. The results come from simulation only.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.17981" target="_blank" rel="noopener">BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework</a></h3>
+    <p class="meta">Suo M, Lin H, Xie J &middot; arXiv cs.RO, 14 Dec 2026</p>
+    <p>The framework maps commercial gaming controllers to multi-DoF manipulators through kinematic modeling and claims broad compatibility with robots and simulators. No cost or accuracy figures were seen.</p>
+  </div>
+  <div class="card">
+    <h3>ICCAS 2026 teleoperation and haptics papers (metadata only)</h3>
+    <p class="meta">Crossref records created 11 Dec 2026; no abstracts in the records</p>
+    <p><a href="https://doi.org/10.23919/iccas71419.2026.11813770" target="_blank" rel="noopener">Safety-Critical Leader-Follower Teleoperation of Heterogeneous Robot Manipulators via Operational Space Control Barrier Functions</a> (Kang, Lee, Jin, et al.) &middot; <a href="https://doi.org/10.23919/iccas71419.2026.11813652" target="_blank" rel="noopener">A Lightweight Multimodal Haptic Glove for High-Fidelity Force and Stiffness Rendering</a> (Byun, Kim, Lee, et al.) &middot; <a href="https://doi.org/10.23919/iccas71419.2026.11813931" target="_blank" rel="noopener">Imitation-Based Grasp Pose Generation with Human Motion Guidance and Point-Cloud Sensing for Robotic Teleoperation</a> (Hu, Kim, Jia, et al.) &middot; <a href="https://doi.org/10.23919/iccas71419.2026.11813923" target="_blank" rel="noopener">A Hierarchical Action-Based Control for Mobile Manipulator Teleoperation with Vision and Language Interfaces</a> (Lim, Kim, Park, et al.)</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; elastography</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43178820/" target="_blank" rel="noopener">DINOCT: robust skin surface localization for robotic noncontact dynamic optical coherence elastography</a></h3>
+    <p class="meta">Bawornkitchaikul R, Wang RK, O&rsquo;Donnell M, Pelivanov I &middot; Biomedical Optics Express, epub 16 Nov 2026 (indexed this week) &middot; <a href="https://doi.org/10.1364/BOE.614189" target="_blank" rel="noopener">doi</a></p>
+    <p>A self-supervised DINO/iBOT model finds the skin surface in OCT images so that a robot can position a noncontact elastography probe. The authors report the lowest error and the fewest catastrophic failures under strong fiber artifacts, but the abstract gives no numbers.</p>
+    <p><em>Why it matters:</em> it shows robotic positioning combined with foundation-model perception for elastography, here optical rather than ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43179056/" target="_blank" rel="noopener">Enhancing wave velocity quantification in in-vivo optical coherence elastography by time-domain mean-value-based motion-artifact separation</a> (title shortened)</h3>
+    <p class="meta">Shi G, Ai S, Wang Y, Guo S, et al. &middot; Biomedical Optics Express, epub 30 Nov 2026 &middot; <a href="https://doi.org/10.1364/BOE.616269" target="_blank" rel="noopener">doi</a></p>
+    <p>A time-domain denoising algorithm separates in-vivo motion artifacts from OCE wave signals and makes the modulus estimates more stable. Results are reported on reference-free metrics only.</p>
+  </div>
+
+  <h2 id="comm">Remote health &amp; communications</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.17963" target="_blank" rel="noopener">Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference</a></h3>
+    <p class="meta">Aun Y, Lai YL, Meng J &middot; arXiv cs.RO, 14 Dec 2026 &middot; summarized from the listing</p>
+    <p>The study attacks the network link that carries action chunks from a remote VLA policy to the robot. Adding 500&nbsp;ms of delay per chunk cut pi0 success from 0.97 to 0.20, and a persistent bias attack cut SmolVLA success from 0.87 to 0.17.</p>
+    <p><em>Why it matters:</em> it adds evidence that delay and link-integrity attacks matter for remotely commanded medical robots, not only for teleoperators.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43173048/" target="_blank" rel="noopener">Radiation necrosis following intraoperative radiotherapy for glioblastoma: association with 5-aminolevulinic acid</a> (title shortened)</h3>
+    <p class="meta">Cifarelli CP, Sarria GR, Schneider M, Kahl KH, et al. &middot; Brachytherapy, epub 11 Dec 2026 &middot; <a href="https://doi.org/10.1016/j.brachy.2026.10.010" target="_blank" rel="noopener">doi</a></p>
+    <p>This secondary analysis of the INTRAGO II trial included 298 patients. Radiation necrosis occurred in 14.3% of the IORT arm and 7.3% of the EBRT-only arm, and 5-ALA fluorescence-guided resection was associated with a lower necrosis hazard (HR 0.47, 95% CI 0.23&ndash;0.98).</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.17501" target="_blank" rel="noopener">CaLM: A Couinaud-aware Liver Model via Global-Regional Factorization and Multi-Landmark Perihepatic Control</a></h3>
+    <p class="meta">Chen D, Liu Y, Liu J, et al. &middot; arXiv eess.IV, 14 Dec 2026</p>
+    <p>This liver shape prior is built for intraoperative guidance from partial surface observations. On 1,323 held-out patients with 10% of vertices observed, the RMSE in unobserved regions was 5.06&nbsp;mm, compared with 10.32&nbsp;mm for a diagonal prior.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.18207" target="_blank" rel="noopener">MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction</a> &middot; <a href="https://arxiv.org/abs/2612.18819" target="_blank" rel="noopener">DexAnchor</a></h3>
+    <p class="meta">arXiv cs.CV/cs.RO, 14 Dec 2026</p>
+    <p>MiroHand reconstructs metric-scale 3D hands in world coordinates from RGB-D and camera parameters; no numbers were seen. DexAnchor fuses body and hand mesh recovery from monocular video to retarget contacts to humanoids, matching 77% of labeled body contacts against 50% for prior baselines. Both are relevant to mesh recovery of the operator or patient.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>No company releases from 7&ndash;14 Dec could be confirmed from the listed ultrasound, telesurgery or haptics firms. News searches returned only items reported earlier: the FDA discussion paper on remote and autonomous robots, the US-to-US Patel telesurgery and the GE ViewPoint Ultra launch. Searches of X and LinkedIn turned up only profile pages and older posts, none of which could be verified as new.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the deadline for transferring journal papers to ICRA 2027, and for revised first-round submissions to IEEE VR 2027 (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These items were not opened or verified, and their contents are not summarized.</p>
+  <ul class="other">
+    <li><a href="https://www.ieee-ras.org/publications/toh/special-issues/haptics-for-human-interaction-oriented-teleoperation-sensorimotor-augmentation-interfaces-and-control/" target="_blank" rel="noopener">IEEE ToH special issue: Haptics for Human-Interaction-Oriented Teleoperation: Sensorimotor Augmentation, Interfaces, and Control</a>. Seen only as a search result; the deadline was not checked.</li>
+    <li><a href="https://www.ieeesmc.org/wp-content/uploads/2026/01/TCYB_CFP_Embodied_Intelligence_for_Immersive_Telepresence.pdf" target="_blank" rel="noopener">IEEE TCYB call for papers: Embodied Intelligence for Immersive Telepresence</a>. The search snippet gives a submission deadline of 31 Mar 2027; the PDF was not opened.</li>
+    <li><a href="https://doi.org/10.21608/ejvs.2026.535428.4080" target="_blank" rel="noopener">Ultrasound Elastography in Veterinary Surgery: Principles, Clinical Applications, and Limitations</a> (Canatan; Egyptian J Vet Sci, Crossref 13 Dec). Seen only in a truncated Crossref response.</li>
+    <li><a href="https://doi.org/10.1016/j.bas.2026.107591" target="_blank" rel="noopener">3D-printed multi-material models in preoperative planning for highly complex pediatric spinal deformities: Workflow, haptic feedback&hellip;</a> (Metzner, et al.; Brain and Spine). Metadata only.</li>
+  </ul>
+</main>
+</body>
+</html>
