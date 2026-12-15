@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-15</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-15</h1>
+  <p class="sub">Today's highlights are a handheld haptic device that renders bimanual grip and internal force for teleoperation, PpIX fluorescence phantoms that stay photostable for 12 weeks, and the European launch of Fujifilm&rsquo;s tracked-probe 3D thyroid ultrasound with PIUR. Sources: the Tuesday arXiv listings (cs.RO, eess.IV, cs.HC, physics.med-ph), PubMed E-utilities (27 records entered 12&ndash;15 Dec), Crossref (records created since 13 Dec; two of four queries were rate-limited), and web searches for news and social posts. Google Scholar redirected the automated queries again and could not be checked. Items already reported were skipped, including the Teleoperation Roadmap, STVR semantic teleoperation and the Sentante transatlantic thrombectomy paper.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#comm">Remote health</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.20216" target="_blank" rel="noopener">PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data</a></h3>
+    <p class="meta">Joyce C, Benedicto V, Honma J, et al. &middot; arXiv cs.RO/cs.HC, submitted 12 Dec 2026</p>
+    <p>PHABS is a 1.94&nbsp;kg self-grounded handheld device that renders each hand's grip force and the internal force between the two hands. In a 10-operator study, internal-force feedback cut the median force on a crushable vase from 5.81 to 3.02&nbsp;N, and grip-force feedback cut egg crushes from 33% to 6% of trials.</p>
+    <p><em>Why it matters:</em> it shows that ungrounded haptic rendering can measurably improve force regulation, which is relevant to lightweight haptic interfaces for remote ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.19396" target="_blank" rel="noopener">Solid tissue-mimicking phantoms with long-term photostability for PpIX fluorescence imaging systems</a></h3>
+    <p class="meta">Bian Y, S&eacute;gaud S, Gil HM, et al. &middot; arXiv physics.med-ph, 15 Dec 2026 listing &middot; summarized from the listing abstract</p>
+    <p>Quantum-dot phantoms reproduce glioma optical properties and PpIX fluorescence, and their photostability was tracked over 12 weeks. They were tested on an in-house multispectral system and on a neurosurgical microscope.</p>
+    <p><em>Why it matters:</em> stable reference phantoms help with calibrating and comparing hyperspectral and fluorescence systems for 5-ALA-guided glioma surgery.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://www.fujifilm.com/cy/en/news/FUJIFILM-Healthcare-Europe-PIUR-IMAGING-Integrated-3D-Thyroid-Imaging-Ultrasound-Europe" target="_blank" rel="noopener">FUJIFILM Healthcare Europe and PIUR IMAGING Bring Integrated 3D Thyroid Imaging Ultrasound to Europe</a></h3>
+    <p class="meta">Fujifilm press release, Ratingen, 3 Dec 2026</p>
+    <p>Fujifilm will distribute PIUR tUS Infinity in the EU, UK, Norway and Switzerland. The product is a tomographic 3D ultrasound add-on with AI-assisted thyroid features, sold standalone or with ARIETTA systems. It launched at the BMUS Congress (8&ndash;10 Dec) and has been on the market since 8 Dec.</p>
+    <p><em>Why it matters:</em> tracked freehand 3D ultrasound reconstruction is now reaching a major OEM channel in Europe.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation, haptics &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.20185" target="_blank" rel="noopener">Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation</a></h3>
+    <p class="meta">Yang H, Chen Z, Grimaldi M, et al. &middot; arXiv cs.RO, submitted 12 Dec 2026</p>
+    <p>In the SAID system, the operator gives intent through hand gestures and a learned controller coordinates the robot fingers. It succeeded in 88 of 130 trials across 13 in-hand tasks, compared with 6 of 130 for direct kinematic retargeting.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.21807" target="_blank" rel="noopener">PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs</a></h3>
+    <p class="meta">Kim M, Yang J, Song G, et al. &middot; arXiv cs.RO, 15 Dec 2026 listing</p>
+    <p>A belief-guided shared-control layer infers manipulation intent from operator motion and scene geometry. On a real humanoid it gave shorter completion times, shorter paths and lower jerk than plain teleoperation, though the abstract gives no percentages.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.22309" target="_blank" rel="noopener">Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation</a></h3>
+    <p class="meta">Kassavetakis G, Oikonomou P, Tzafestas CS &middot; arXiv cs.RO, submitted 14 Dec 2026 (Humanoids 2026)</p>
+    <p>DMPs learn trajectory and stiffness from kinesthetic demonstrations, and an energy tank keeps stiffness adaptation passive. It was shown on a 7-DoF arm doing collaborative load carrying; the abstract gives no quantitative results.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.21978" target="_blank" rel="noopener">SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection</a></h3>
+    <p class="meta">Calabria M, Lichtsteiner M, Zhu H, et al. &middot; arXiv cs.RO/cs.HC, 15 Dec 2026 listing</p>
+    <p>This open-source XR pipeline lets a single operator collect data on a Unitree G1. Compared with the vendor's system, session time per successful episode fell from 45.7 to 21.5&nbsp;s and storage per episode from 295 to 90&nbsp;MB.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1109/lra.2026.3762883" target="_blank" rel="noopener">Visual Compensation for Proprioceptive Discrepancies in Dexterous Teleoperation: A Controlled Human Study in Virtual Environments</a></h3>
+    <p class="meta">Zhang H, Dalla Gasperina S, Ueno T, et al. &middot; IEEE RA-L, Crossref record 14 Dec 2026 &middot; metadata only (IEEE page did not load)</p>
+    <p>Only the title was seen. It may be relevant to visual feedback design in mixed-reality teleoperation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.20534" target="_blank" rel="noopener">ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant</a></h3>
+    <p class="meta">Chen YH, Chen XY, Wang HY, et al. &middot; arXiv cs.HC, 15 Dec 2026 listing</p>
+    <p>An AR remote-collaboration system with live summarization and playback. In an N=11 study it improved recall (p&lt;0.05) and lowered NASA-TLX workload relative to video and AR-only meetings.</p>
+  </div>
+
+  <h2 id="us">Ultrasound, elastography &amp; palpation</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1109/tmrb.2026.3763228" target="_blank" rel="noopener">AFTC: An Adaptive Force-Trajectory Coupling Strategy for Autonomous Robotic Ultrasound Scanning</a></h3>
+    <p class="meta">Xue D, Zhang D, Liu Z, et al. &middot; IEEE T-MRB, Crossref record 14 Dec 2026 &middot; metadata only (IEEE page did not load)</p>
+    <p>A new T-MRB paper on coupling force control with trajectory adaptation in autonomous scanning. Only the title was seen.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1109/tuson.2026.3763100" target="_blank" rel="noopener">A Mathematical Framework for Synthesizing Ultrasound Elastography from B-mode Images via Deep Learning</a></h3>
+    <p class="meta">Zhou Z, Yu X, Lu CH, et al. &middot; IEEE Trans. Ultrasonics, Crossref record 14 Dec 2026 &middot; metadata only</p>
+    <p>Only the title was seen. It may be useful context for SWE-free stiffness estimation in prostate imaging.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/jum.70595" target="_blank" rel="noopener">Diagnostic Value of a Multimodal Ultrasound Signature in Endometrial Cancer</a></h3>
+    <p class="meta">Su M, Mo C, Zhu Y, et al. &middot; J Ultrasound Med, Crossref record 15 Dec 2026</p>
+    <p>A prospective study of 216 women combining shear-wave elastography, viscoelastic imaging and micro-angiography. Mean SWE stiffness gave an AUC of 0.892, and the combined model gave 0.931.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.20335" target="_blank" rel="noopener">OCT-Guided Hierarchical Global-to-Local Data-driven Tissue Deformation Framework for Robotic Palpation Planning</a> &middot; <a href="https://arxiv.org/abs/2612.20345" target="_blank" rel="noopener">Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation</a></h3>
+    <p class="meta">Ma G, Qin T, Liu J, Draelos M (submitted 13 Dec) &middot; Banerjee C &middot; arXiv cs.RO</p>
+    <p>OCT-DeformNet predicts micro-scale surface deformation with mean errors of 0.10&ndash;0.14&nbsp;mm on phantoms and 0.26&ndash;0.34&nbsp;mm ex vivo, and it is used to plan palpation. The second paper uses Fisher information to show that normal force alone cannot separate inclusion depth from stiffness, and that adding surface displacement shrinks the achievable depth uncertainty by about two orders of magnitude. The second paper was summarized from the listing only.</p>
+    <p><em>Why it matters:</em> the depth&ndash;stiffness identifiability result applies to haptic and elastographic patient models in tele-palpation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.19226" target="_blank" rel="noopener">Do Echocardiography Foundation Models Read Ejection Fraction off Ventricular Size? A Preregistered Audit</a></h3>
+    <p class="meta">Nguyen Tien D &middot; arXiv eess.IV, 15 Dec 2026 listing</p>
+    <p>On 2,565 held-out videos, EF error shifts by about &minus;3.13 points per doubling of end-diastolic volume. A label-noise simulation predicts &minus;1.87 points even for a perfect predictor.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.70267/ic-ccet.2026.25.107113" target="_blank" rel="noopener">Computer Vision Algorithms for Autonomous Robotic Ultrasound: Applications, Challenges, and Future Directions</a></h3>
+    <p class="meta">Zhu L &middot; Exploring Science Academic Conference Series, Crossref record 15 Dec 2026</p>
+    <p>A short review covering visual servoing, segmentation, imitation learning and sim-to-real gaps in autonomous robotic ultrasound. It comes from a minor venue.</p>
+  </div>
+
+  <h2 id="comm">Remote health &amp; telesurgery</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43182831/" target="_blank" rel="noopener">Evolution of minimally invasive thoracic surgery to single-port telesurgery</a></h3>
+    <p class="meta">Hu Y, Li C, Ding C, et al. &middot; Asian Cardiovasc Thorac Ann, epub 14 Dec 2026 &middot; <a href="https://doi.org/10.1177/02184923261516985" target="_blank" rel="noopener">doi</a></p>
+    <p>A narrative review of one group's path from uniportal VATS to single-port telesurgery over distances of more than 8,000&nbsp;km. It names network reliability, bedside-team capability and governance as the main safety factors, and reports no new outcome data.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43184782/" target="_blank" rel="noopener">Accuracy of a noninvasive augmented reality-based navigation system for total hip arthroplasty in the lateral decubitus position</a> (title shortened)</h3>
+    <p class="meta">Amano Y, Takada R, Miyatake K, et al. &middot; Eur J Orthop Surg Traumatol, epub 14 Dec 2026 &middot; <a href="https://doi.org/10.1007/s00590-026-05084-3" target="_blank" rel="noopener">doi</a></p>
+    <p>In a retrospective study of 80 patients, smartphone AR navigation reduced cup-inclination error to 2.9 &plusmn; 2.5&deg;, against 4.9 &plusmn; 3.7&deg; with a goniometer. Outliers of 5&deg; or more fell from 17 to 8. The company provided technical support.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.20664" target="_blank" rel="noopener">Medical Phantom Discrimination with Hyperspectral Imaging</a></h3>
+    <p class="meta">Blanch-Perez-del-Notario C, Soebrata F, Beukema G, et al. &middot; arXiv eess.IV, 15 Dec 2026 listing</p>
+    <p>This SWIR hyperspectral and snapshot-imaging study for fluorescence-guided surgery comes from the RETINA project. It identifies the most discriminative bands and shows that broad quantum-dot-like responses and 1200/1450&nbsp;nm sensors keep useful contrast; there is no single headline number.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.19470" target="_blank" rel="noopener">Neural spectral-space-time model for dynamic compressive hyperspectral imaging</a></h3>
+    <p class="meta">Al Kubaisy R, Yee J, Monakhova K &middot; arXiv eess.IV, 15 Dec 2026 listing</p>
+    <p>This method recovers hyperspectral video from a dual-camera snapshot system. On dynamic scenes it doubles spectral similarity and gains about 9&nbsp;dB PSNR over prior methods. The work is not medical, but it may matter for video-rate intraoperative HSI.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.19458" target="_blank" rel="noopener">Real-Time Volumetric Prediction of Intrinsic Tissue Deformation in 4D OCT for Robot Motion Planning</a></h3>
+    <p class="meta">Ma G, Zhao W, Zhang C, et al. &middot; arXiv cs.RO, 15 Dec 2026 listing</p>
+    <p>The model predicts the next OCT volume in about 3.2&nbsp;ms with 0.13&ndash;0.17&nbsp;mm error. Planning on these predictions cut simulated collisions from 17.5% to 6.3% and raised task success from 50% to 90%.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>Apart from the Fujifilm/PIUR launch above, no new releases from 8&ndash;15 Dec could be confirmed from the ultrasound, telesurgery or haptics companies on the list. News searches returned only items reported earlier: the ACS US-to-US telesurgery, Toumai's CE mark and Apricity's funding. Searches of X and LinkedIn turned up profile pages and older papers, none verifiably new.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the ICRA 2027 journal-transfer deadline and the IEEE VR 2027 first-round revision deadline (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These items were not opened or verified, and their contents are not summarized.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.3390/diagnostics16244260" target="_blank" rel="noopener">Multimodal LLMs interpreting TAP-block ultrasound videos</a> (Diagnostics, Crossref 14 Dec). This title is paraphrased from a partial Crossref response and could not be verified.</li>
+    <li><a href="https://doi.org/10.1002/rcs.70268" target="_blank" rel="noopener">Correction to &ldquo;A Master-Follower Teleoperation System for Robotic Catheterisation: Design, Characterisation and Tracking Control&rdquo;</a> (IJMRCAS, 15 Dec). Correction notice only.</li>
+    <li><a href="https://arxiv.org/abs/2612.21340" target="_blank" rel="noopener">TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning</a> (arXiv cs.RO). Title only; the abstract was not read.</li>
+    <li><a href="https://www.medtechdive.com/press-release/20261202-new-distributor-agreement-with-fujifilm-healthcare-europe-for-ultrasound/" target="_blank" rel="noopener">New distributor agreement with Fujifilm Healthcare Europe for ultrasound</a> (MedTech Dive press release, 2 Dec). Seen only as a search result.</li>
+  </ul>
+</main>
+</body>
+</html>
