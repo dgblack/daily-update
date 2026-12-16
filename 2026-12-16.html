@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Research Update 2026-12-16</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#1d4ed8; --card:#fff; --border:#e7e5e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141210; --fg:#f5f5f4; --muted:#a8a29e; --accent:#7aa2ff; --card:#1c1917; --border:#292524; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:2.5rem 1rem; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; }
+  p.sub { color:var(--muted); margin:0 0 2rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:.6rem; padding:1rem 1.25rem; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+
+  h2 { font-size:1.15rem; margin:2rem 0 .6rem; }
+  .card { margin:0 0 .8rem; } .card h3 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { color:var(--muted); font-size:.85rem; margin:0 0 .4rem; } .card p { margin:.3rem 0; }
+  nav a { margin-right:.8rem; display:inline-block; }
+  ul.other li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; All reports</a></p>
+  <h1>Daily Research Update &middot; 2026-12-16</h1>
+  <p class="sub">It was a quiet day. The top items are a new T-RO paper from Takagi, Li, Gomi and Burdet on intention-assimilation impedance control for teleoperation, a closed-loop robot that acquires intracardiac echo views on its own, and a wrist-mapped Omega.7&ndash;KUKA teleoperation study accepted to IEEE Telepresence 2026. Sources: the Wednesday arXiv listings (cs.RO, eess.SY, eess.IV, cs.HC, physics.med-ph), PubMed E-utilities (37 records entered 14&ndash;16 Dec), Crossref (records created since 15 Dec) and web searches for news and social posts. Google Scholar redirected the automated queries again, so it could not be checked. Items already reported were skipped.</p>
+  <nav><a href="#top">Top picks</a><a href="#tele">Teleoperation &amp; MR</a><a href="#us">Ultrasound</a><a href="#comm">Remote health</a><a href="#cv">Vision &amp; imaging</a><a href="#news">Industry &amp; social</a><a href="#up">Upcoming</a><a href="#other">Other links</a></nav>
+
+  <h2 id="top">Top picks</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1109/tro.2026.3763895" target="_blank" rel="noopener">Intention assimilation control for accurate tracking with variable impedance in teleoperation</a></h3>
+    <p class="meta">Takagi A, Li Y, Gomi H, Burdet E &middot; IEEE Transactions on Robotics, Crossref record 15 Dec 2026 &middot; metadata only (the record has no abstract)</p>
+    <p>Only the title and authors were seen. It is a new T-RO paper on variable-impedance teleoperation that uses the operator's inferred intention to improve tracking, from the group behind the interpersonal &ldquo;intention assimilation&rdquo; control work.</p>
+    <p><em>Why it matters:</em> it bears directly on the trade-off between transparency and stability under variable impedance in bilateral teleoperation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.23042" target="_blank" rel="noopener">Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound</a></h3>
+    <p class="meta">Huh J, Kim YH, Kapoor A, Sharma P, Comaniciu D &middot; arXiv cs.RO, 16 Dec 2026 listing</p>
+    <p>The robot steers the catheter to clinically defined ICE views using only the catheter-tip ultrasound image as feedback. A retrospective evaluation on 858 clinical cases gave mean centre-to-fan errors of 6.5&ndash;11.3&nbsp;mm across six view classes. In a flow phantom the robot reached target views in 1&ndash;3 replanning iterations, and two in vivo porcine experiments reproduced the target views.</p>
+    <p><em>Why it matters:</em> it is an image-driven example of autonomous view acquisition, and the same approach applies to autonomous and shared-control robotic ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.24847" target="_blank" rel="noopener">Toward Accessible Surgical Robotics Research: Wrist-Mapped Teleoperation of a 7-DoF Industrial Manipulator</a></h3>
+    <p class="meta">Genoud L, Clough R, Brown J, Burdet E &middot; arXiv cs.RO, 16 Dec 2026 listing &middot; accepted to IEEE Telepresence 2026</p>
+    <p>The study compares two wrist-orientation mappings from an Omega.7 haptic master to a KUKA LBR iiwa. Mapping master pitch and roll directly to joints J6 and J7 strongly reduced cross-axis and proximal joint motion, at the cost of higher translational tracking error. The abstract gives no numbers.</p>
+  </div>
+
+  <h2 id="tele">Teleoperation, haptics &amp; mixed reality</h2>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1016/j.eng.2026.09.019" target="_blank" rel="noopener">Interconnected Digital Twin for Cross-Border Collaborative Teleoperation of Heterogeneous Robots</a></h3>
+    <p class="meta">Mun CH, Han J, Park H, Jun MBG, Park HW &middot; Engineering (Elsevier, open access), Crossref record 15 Dec 2026 &middot; metadata only (the Elsevier page did not load)</p>
+    <p>Only the title was seen. It may be relevant to digital-twin mediated teleoperation over long-distance networks, which is close to model-mediated teleoperation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1007/s42486-026-00287-3" target="_blank" rel="noopener">A facial haptic display for conveying out-of-view social cues in XR</a></h3>
+    <p class="meta">Gao X, Li W, Song F, et al. &middot; CCF Trans. Pervasive Computing and Interaction, Crossref record 16 Dec 2026 &middot; metadata only</p>
+    <p>The title describes a facial haptic display that conveys social cues outside the field of view in XR. Only the title was seen.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1007/978-981-92-3078-5_13" target="_blank" rel="noopener">Pico-Gewu: A Virtual Reality Teleoperation Simulation Platform for Embodied Intelligence Data Collection Based on Pico VR and Unity</a></h3>
+    <p class="meta">Jiang Z, Ye L, Peng Y, et al. &middot; Advances in Bio-inspired System and Robotics (LNME), Crossref record 15 Dec 2026 &middot; metadata only</p>
+    <p>A VR teleoperation simulator for collecting robot data. Only the title was seen.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.23763" target="_blank" rel="noopener">Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding</a></h3>
+    <p class="meta">Kitagishi T, Eguchi M, Hiroi Y, Hiraki T &middot; arXiv cs.RO/cs.HC, 16 Dec 2026 listing</p>
+    <p>The dataset holds 670,720 robotic strokes with friction sound, triaxial acceleration and normal force. A sound-based classifier reached 98.1% accuracy on held-out repeats, falling to 49.3&ndash;86.2% when whole sliding lines were withheld. The authors suggest remote tactile communication as a use.</p>
+  </div>
+
+  <h2 id="us">Ultrasound &amp; robotic ultrasound</h2>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43193610/" target="_blank" rel="noopener">Feasibility, safety and efficacy of 3D ultrasound-guided transperineal targeted microwave ablation (TMA) for treatment of &hellip;</a> (title truncated)</h3>
+    <p class="meta">Siu BWH, Yuen SKK, Wong HF, et al. &middot; Prostate Cancer Prostatic Dis, epub 15 Dec 2026 &middot; <a href="https://doi.org/10.1038/s41391-026-01184-7" target="_blank" rel="noopener">doi</a></p>
+    <p>In a prospective pilot (NCT05443451), 12 men with LUTS had 3D-ultrasound-guided transperineal microwave ablation. There were no grade &ge;3 complications and prostate volume fell 37.2%. At 12 months IPSS went from 28.0 to 8.0 and Qmax from 8.6 to 14.0&nbsp;ml/s.</p>
+    <p><em>Why it matters:</em> it is another transperineal prostate intervention that relies on 3D ultrasound guidance, which is relevant to the prostate imaging pipeline.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.24563" target="_blank" rel="noopener">Image Quality Improvement based on the Variance of Diffusion Restoration Models: an Application to SAR and Medical Ultrasound Imagery</a></h3>
+    <p class="meta">Zhang Y, Huneau C, Idier J, Mateus D &middot; arXiv eess.IV, 16 Dec 2026 listing</p>
+    <p>The method despeckles beamformed ultrasound by combining a physical model with a pretrained diffusion prior, using the variance across diffusion samples. The abstract reports results competitive with the state of the art on simulated and real data, but gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://doi.org/10.1002/uog.70398" target="_blank" rel="noopener">Three-Dimensional ultrasound of uterine&ndash;bladder interface and residual myometrial thickness in Cesarean scar ectopic pregnancy</a></h3>
+    <p class="meta">D&rsquo;Alonzo I, Di Ruzza V, Khalil A, et al. &middot; Ultrasound Obstet Gynecol, Crossref record 16 Dec 2026 &middot; metadata only</p>
+    <p>A clinical 3D ultrasound paper. Only the title was seen.</p>
+  </div>
+  <p class="meta">Elastography this window was all liver or renal (for example, <a href="https://pubmed.ncbi.nlm.nih.gov/43189278/" target="_blank" rel="noopener">HERMES 2D-SWE in diabetes on SGLT2 inhibitors</a>, where liver stiffness fell 22.9% over 6 months). Nothing on prostate SWE or micro-ultrasound appeared.</p>
+
+  <h2 id="comm">Remote health, telepresence &amp; surgical robotics</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.24852" target="_blank" rel="noopener">FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients</a></h3>
+    <p class="meta">Ragusa I, Vitale P, Rettori L, Fiorini L, et al. &middot; arXiv cs.RO/eess.SY, 16 Dec 2026 listing (ISMICT 2025)</p>
+    <p>The platform combines wearables, a telepresence robot and gesture recognition for remote monitoring. In simulation it showed low latency and high reliability, and performance degraded only under extreme workloads.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.23281" target="_blank" rel="noopener">SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer</a></h3>
+    <p class="meta">Ai L, Zhou C, Wang Y, Tokuda J, Chen Y, et al. &middot; arXiv cs.RO, 16 Dec 2026 listing</p>
+    <p>This open-source 3D Slicer extension visualizes and controls continuum robots, updating robot shape at 37&ndash;92&nbsp;Hz. It was demonstrated for robot-assisted 3D reconstruction, a catheter training simulator and robotic catheter navigation.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.23756" target="_blank" rel="noopener">SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning</a></h3>
+    <p class="meta">Tang Y, Zhang S, Jiang Z, et al. &middot; arXiv cs.RO, 16 Dec 2026 listing</p>
+    <p>A GPU-accelerated simulator built on the Newton engine, with more than 20 tasks for the Sentire C1000 and dVRK. It supports RL, imitation learning and sim-to-real transfer. The abstract gives no numbers.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43194616/" target="_blank" rel="noopener">Virtual Reality versus Augmented Reality Bronchoscopy Simulation-Based Training: A Randomised Controlled Trial &hellip;</a> (title truncated)</h3>
+    <p class="meta">Naik A, Cold KM, Agbontaen KO, et al. &middot; Respiration 2026;105(11) &middot; <a href="https://doi.org/10.1159/000551106" target="_blank" rel="noopener">doi</a></p>
+    <p>In this RCT, 30 novices trained on either a VR or an AR simulator. VR gave more complete diagnostic examinations on the first test, and AR gave shorter procedures on the second test (&minus;48&nbsp;s). VR had lower mental demand but higher physical demand on NASA-TLX.</p>
+  </div>
+
+  <h2 id="cv">Computer vision &amp; imaging</h2>
+  <div class="card">
+    <h3><a href="https://arxiv.org/abs/2612.24195" target="_blank" rel="noopener">UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body</a></h3>
+    <p class="meta">Varam D, Aminosharieh Najafi T, Atienza D &middot; arXiv cs.CV/eess.IV, 16 Dec 2026 listing</p>
+    <p>A single-decoder student of Fast SAM 3D Body for whole-body mesh recovery, distilled from unlabeled images. It matches or slightly beats its teacher while running 1.8&times; faster for one person and 3.1&times; faster for 16 people, which is 8.9&times; and 7.5&times; faster than the original SAM 3D Body.</p>
+    <p><em>Why it matters:</em> fast whole-body mesh recovery is useful for real-time patient modelling in tele-ultrasound.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43188601/" target="_blank" rel="noopener">Visible-NIR snapshot hyperspectral imaging using an end-to-end optimized metalens</a></h3>
+    <p class="meta">Kobayashi F, Miyata M, Shimizu H, et al. (NTT) &middot; Optics Express 34(25), epub 11 Dec 2026 &middot; <a href="https://doi.org/10.1364/OE.621511" target="_blank" rel="noopener">doi</a></p>
+    <p>A 2.3&nbsp;mm SiN metalens snapshot camera captures 45 bands from 430 to 870&nbsp;nm. It reconstructs better than hand-designed metalenses in both simulation and experiment. The work is not medical, but it points toward compact snapshot HSI for surgical scopes.</p>
+  </div>
+
+  <h2 id="news">Industry, news &amp; social</h2>
+  <p>No new releases dated 9&ndash;16 Dec could be confirmed from the ultrasound, telehealth, surgical-robot or haptics companies on the list. News searches returned only items reported earlier, such as the US-to-US Toumai telesurgery and the FDA telesurgery workshop. LinkedIn and X searches returned profile pages and reposts of the October telesurgery case, with nothing verifiably new.</p>
+
+  <h2 id="up">Upcoming</h2>
+  <ul class="other">
+    <li><strong>31 Dec:</strong> the ICRA 2027 journal-transfer deadline and the IEEE VR 2027 first-round revision deadline (both reported previously).</li>
+    <li><strong>5 Jan 2027:</strong> comments are due on the FDA discussion paper on benefit&ndash;risk for autonomous and teleoperated robots (reported previously).</li>
+    <li><strong>29 Jan 2027:</strong> the deadline for the Springer Nature collection &ldquo;Medical Ultrasound: Emerging Techniques and Applications&rdquo; (reported previously).</li>
+  </ul>
+
+  <h2 id="other">Other Links</h2>
+  <p class="meta">These items were not opened or verified, and their contents are not summarized.</p>
+  <ul class="other">
+    <li><a href="https://doi.org/10.1007/978-3-031-49620-2_82-1" target="_blank" rel="noopener">Augmented Reality in 3D Modeling in Prostatectomy</a> (Porpiglia, Checcucci, et al., Tewari&rsquo;s Textbook of Prostate Cancer). Seen as Crossref metadata only.</li>
+    <li><a href="https://doi.org/10.47102/annals-acadmedsg.v26n1p118" target="_blank" rel="noopener">Virtual Reality and Telepresence for Military Medicine</a> (Satava, Ann Acad Med Singapore). The Crossref record was created 15 Dec, but this may be an archival reissue of an older article.</li>
+    <li><a href="https://doi.org/10.1145/3862644.3862689" target="_blank" rel="noopener">BI-RADS Classification of Breast Tumors Using 3D Volumetric Ultrasound Fused with Radio Frequency Power Spectrum</a> (ACM conference proceedings). Seen as Crossref metadata only.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/43187104/" target="_blank" rel="noopener">Integrating extended reality (XR) into training</a> (Best Pract Res Clin Anaesthesiol). A narrative review with no new data.</li>
+    <li><a href="https://fr.linkedin.com/in/auger-caroline-61532126" target="_blank" rel="noopener">LinkedIn repost about the Toumai US telesurgery of 25 Oct</a>. Seen only as a search snippet; the event was reported earlier.</li>
+  </ul>
+</main>
+</body>
+</html>
